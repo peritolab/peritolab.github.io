@@ -1,8 +1,8 @@
 # Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año
 
-> Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 % en su carpeta.
+> Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.
 
-Publicado el 24 de octubre de 2026 · actualizado el 30 de octubre de 2026 · por el equipo de PeritoLab
+Publicado el 24 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
 
 GPFIAL S.L.P. es un gabinete pericial de Canarias que hace peritaciones de automóvil para aseguradoras y flotas. Cada jornada vuelve con cientos de fotos de muchos vehículos, de varios peritos y de varios móviles. PeritoLab Matrículas nació ahí: es la herramienta que el propio gabinete necesitaba para dejar de separar fotos a mano. Este es su caso, con sus números reales.
 
@@ -65,9 +65,9 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 ## Sigue leyendo
 
+- [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 - [**Programa para las fotos del peritaje: qué mirar antes de elegirlo** Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html)
 - [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
-- [**Cómo ordenar las fotos por fecha de captura en Windows** Por qué las fotos del peritaje salen desordenadas por nombre y cómo ordenarlas en Windows por la fecha en que se hicieron, sin instalar nada.](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

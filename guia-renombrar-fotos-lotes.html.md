@@ -74,8 +74,8 @@ Para Windows 10 y 11 · gratis
 ## Sigue leyendo
 
 - [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
-- [**Fotos HEIC del iPhone en peritaje: qué son y cómo pasarlas a JPG** Qué es el formato HEIC del iPhone, por qué da problemas en peritaje y cómo pasar las fotos a JPG sin subirlas a ninguna web.](https://peritolab.es/guia-fotos-heic-iphone.html)
-- [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 % en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
+- [**Fotos HEIC del iPhone en peritaje: qué son y cómo pasarlas a JPG** Qué es el formato HEIC del iPhone, por qué da problemas en peritaje y cómo pasar las fotos a JPG en Windows, gratis y sin subirlas a ninguna web.](https://peritolab.es/guia-fotos-heic-iphone.html)
+- [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

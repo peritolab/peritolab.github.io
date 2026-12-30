@@ -49,8 +49,8 @@ Para Windows 10 y 11 · gratis
 ## Sigue leyendo
 
 - [**Cómo quitar la ubicación GPS de las fotos antes de enviarlas** Cómo saber si una foto guarda dónde se hizo y quitar la ubicación GPS en Windows, iPhone y Android antes de enviar las fotos de un siniestro.](https://peritolab.es/guia-quitar-gps-fotos.html)
-- [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 % en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
-- [**Programa para las fotos del peritaje: qué mirar antes de elegirlo** Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html)
+- [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
+- [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

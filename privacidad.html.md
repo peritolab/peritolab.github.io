@@ -2,7 +2,7 @@
 
 > Política de privacidad de PeritoLab: quién es el responsable, qué hacen sus aplicaciones y qué datos tratan.
 
-Última actualización: 28 de octubre de 2026
+Última actualización: 30 de diciembre de 2026
 
 ## 1. Responsable
 
@@ -91,18 +91,6 @@ Dejar el correo no supone aceptar publicidad: las novedades son aparte y el Comp
 
 PeritoLab Conversor, la otra aplicación gratuita (cambia el formato de las fotos), funciona igual que el Compresor: convierte las fotos en tu ordenador y sin internet, y trata los mismos datos, para lo mismo, con la misma base legal y durante el mismo tiempo que en la tabla de arriba. En sus estadísticas de uso va cuántas fotos llevas convertidas (nunca las fotos ni sus nombres), y también se pueden quitar en «Acerca de».
 
-### PeritoLab Taller
-
-PeritoLab Taller, la aplicación de recepción de coches para talleres, trabaja en tu ordenador. Las fotos, las fichas, las firmas y los datos de tus clientes se quedan en él y en tu propia nube (OneDrive, Google Drive…): a PeritoLab no nos llega nada de eso, y sobre esos datos el responsable es tu taller. Solo se conecta para esto:
-
-| Cuándo | Qué datos | Para qué | Base legal |
-|---|---|---|---|
-| **Buscar actualizaciones** (una vez al día) | Tu dirección IP llega a GitHub al descargar el aviso de versión | Avisarte de versiones nuevas | Interés legítimo |
-| **Estadísticas de uso** (una vez al día; se pueden quitar en Ajustes › Apariencia) | Un número al azar de esa instalación, la versión y cuántos coches lleva recibidos. Nunca fotos, matrículas ni clientes | Saber cuánto se usa y mejorarla | Interés legítimo |
-| **Contarnos qué mejorar**, solo si lo envías tú | Lo que escribas, el nombre de tu taller y, si lo marcas, tu teléfono, la versión de la aplicación y la de Windows. Nunca fotos | Leerlo, contestarte y mejorar la aplicación | Interés legítimo |
-
-Las estadísticas y lo que nos cuentes se guardan con los proveedores del apartado 4 (Google). Las estadísticas, como mucho 13 meses desde la última vez que usaste la aplicación. Si algo falla, el error se apunta en un archivo de tu propio ordenador: no se nos envía nada.
-
 ## 10. Esta web
 
 **Sin cookies, para todo el mundo.** Cuando abres una página se suma 1 a un contador de visitas en nuestro servidor (Google) con solo estos datos: qué página es, el día, de qué tipo de sitio vienes (un buscador, otra web, una red social o directamente, sin la dirección exacta), si vienes de otra página de esta misma web (cuál) y si es un móvil o un ordenador. También se suma 1 al contador de cada botón que pulsas (descargar, escribirnos, pedir una demo, ver una aplicación, los precios o el vídeo) y, al salir de una página, al de cuánto tiempo has estado en ella (por tramos: menos de 10 segundos, de 10 a 30…) y hasta dónde has bajado (un cuarto, la mitad…). No se guarda nada tuyo: ni tu dirección IP ni ningún identificador, nada une una página con la siguiente, y no se puede saber quién ha visitado la web. Lo mismo con los enlaces de los correos de novedades: se cuenta cuántas veces se pulsa cada enlace de una campaña, sin saber quién lo ha pulsado (todos reciben el mismo enlace).
@@ -120,16 +108,6 @@ Si te ha llegado un correo nuestro presentándote PeritoLab sin que nos conocier
 | Tu correo profesional y, si aparecen en esa fuente, el nombre de tu empresa, tu nombre, tu ciudad y tu sector; si nos contestas, si te interesa o no y alguna nota de lo que hablemos | Presentarte PeritoLab con uno o, como mucho, dos correos (el segundo solo si no contestas) | Interés legítimo en dar a conocer un producto a profesionales del sector (art. 6.1.f del RGPD) |
 
 Todos esos correos llevan un enlace para no recibir más. Si lo pulsas, o nos lo pides escribiendo a contacto.peritolab@gmail.com, o nos dices que no te interesa, no volvemos a escribirte: solo guardamos tu correo en la lista de bajas para no hacerlo nunca más. Si contesta alguien de tu empresa, tampoco escribimos a los demás. Si no contestas, tus datos se borran solos a los 12 meses. Se guardan y se envían con los proveedores del apartado 4 (Google). Tienes los mismos derechos del apartado 6, incluido el de oponerte, y puedes reclamar ante la Agencia Española de Protección de Datos.
-
-## 12. El programa piloto para talleres
-
-Si rellenas el formulario de la [página de talleres](https://peritolab.es/talleres.html) para entrar en el piloto, esos datos sí nos llegan con tu nombre: los necesitamos para contestarte.
-
-| Qué datos | Para qué | Base legal |
-|---|---|---|
-| El nombre del taller y tu correo y, si los pones, tu nombre, tu teléfono, tu ciudad y cuántos coches recibís a la semana; después, alguna nota de lo que hablemos | Contestarte, ponerte en marcha el piloto y hablar contigo de cómo te va | Tu consentimiento, al enviar el formulario con la casilla marcada (art. 6.1.a del RGPD) |
-
-Se guardan con los proveedores del apartado 4 (Google) y solo los usamos para el piloto: no te llegan correos automáticos de novedades ni de presentación por haberlo rellenado. Si el piloto no llega a nada, se borran a los 12 meses de la solicitud o del último cambio. Puedes retirar tu consentimiento y pedir que los borremos cuando quieras escribiendo a contacto.peritolab@gmail.com, y tienes los demás derechos del apartado 6.
 
 ---
 

@@ -32,7 +32,7 @@ Funciones
 
 ## Lo que hace falta para cambiar el formato de un reportaje
 
-Para peritos, talleres y tramitadores que reciben fotos en un formato y las tienen que entregar en otro.
+Para peritos, gabinetes y tramitadores que reciben fotos en un formato y las tienen que entregar en otro.
 
 ### Seis formatos
 

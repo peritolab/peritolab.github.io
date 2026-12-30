@@ -1,8 +1,8 @@
 # Sobre PeritoLab
 
-> Quién hace PeritoLab: software para Windows para peritos de automóvil, gabinetes y talleres, nacido en un gabinete pericial de Canarias. Qué programas hace y cómo trabaja.
+> Quién hace PeritoLab: software para Windows para peritos de automóvil y gabinetes, nacido en un gabinete pericial de Canarias. Qué programas hace y cómo trabaja.
 
-PeritoLab hace programas para Windows que resuelven el trabajo con las fotos de los vehículos: separarlas por matrícula, prepararlas para la plataforma de la aseguradora y montar el reportaje fotográfico del informe pericial. Es software desarrollado en España para peritos de automóvil, gabinetes periciales y talleres.
+PeritoLab hace programas para Windows que resuelven el trabajo con las fotos de los vehículos: separarlas por matrícula, prepararlas para la plataforma de la aseguradora y montar el reportaje fotográfico del informe pericial. Es software desarrollado en España para peritos de automóvil y gabinetes periciales.
 
 ## Cómo nació
 
@@ -15,7 +15,6 @@ Antes de usarla en el día a día se probó con su archivo real de 2025 y 2026, 
 - **PeritoLab Matrículas**: lee la matrícula de cada foto, separa la jornada en una carpeta por vehículo y crea el reportaje fotográfico en PDF. Tiene 30 días de prueba sin tarjeta. [Ver PeritoLab Matrículas](https://peritolab.es/matriculas.html).
 - **PeritoLab Compresor**, gratis: reduce el peso de las fotos de un siniestro, quita la ubicación GPS y pasa de HEIC a JPG. [Ver el Compresor](https://peritolab.es/compresor.html).
 - **PeritoLab Conversor**, gratis: convierte las fotos HEIC del iPhone a JPG, PNG, WebP, TIFF o PDF conservando su fecha. [Ver el Conversor](https://peritolab.es/conversor.html).
-- **PeritoLab Taller**, en programa piloto: la recepción de vehículos en el taller, con las fotos por matrícula y una hoja que firma el cliente. [Ver PeritoLab Taller](https://peritolab.es/talleres.html).
 
 Todos funcionan en Windows 10 y 11 (64 bits) y se descargan desde la [página de descarga](https://peritolab.es/descarga.html).
 

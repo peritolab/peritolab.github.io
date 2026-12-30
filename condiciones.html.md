@@ -2,7 +2,7 @@
 
 > Condiciones de uso de PeritoLab: quién es el responsable, qué hacen sus aplicaciones y qué datos tratan.
 
-Última actualización: 10 de octubre de 2026
+Última actualización: 30 de diciembre de 2026
 
 ## 1. Quién ofrece el servicio
 
@@ -87,12 +87,6 @@ Las fotos comprimidas se guardan en una carpeta nueva y los originales no se toc
 ### PeritoLab Conversor
 
 PeritoLab Conversor (cambia el formato de las fotos) es también **gratuito**, con las mismas condiciones que el Compresor de este apartado: sin límite de fotos, con el correo como registro, tal cual, y sin permiso para revenderlo ni distribuirlo modificado. Las fotos convertidas se guardan en una carpeta nueva y los originales no se tocan.
-
-### PeritoLab Taller
-
-PeritoLab Taller es **gratuito para quien la instala durante el programa piloto**, sin registro y sin tarjeta. Cuando el piloto acabe, las instalaciones nuevas serán de pago; quien la instaló durante el piloto la sigue teniendo gratis. Se ofrece **tal cual**: hacemos lo posible para que funcione bien, pero no garantizamos que no tenga fallos ni que vaya a estar siempre disponible, y podemos cambiarla.
-
-Las fichas, las fotos y las hojas se guardan en tu ordenador: **haz tus propias copias de seguridad**. Las condiciones que aparecen en la hoja que firma el cliente las escribes tú y son responsabilidad de tu taller, igual que el tratamiento de los datos de tus clientes; revísalas con tu gestor o asesor. La aplicación no decide si una firma o una hoja tiene validez en un caso concreto. No está permitido revenderla ni distribuirla modificada. En lo demás, se aplican los apartados 10, 11 y 13 de estas condiciones.
 
 ---
 

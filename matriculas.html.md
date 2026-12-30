@@ -254,9 +254,9 @@ Sí, cuando quieras, desde la propia aplicación. Si te das de baja, la licencia
 
 En Windows 10 y 11 de 64 bits. Cada ordenador ocupa una plaza del plan, y puedes liberarla desde la propia aplicación.
 
-**¿Sirve para talleres y tramitadores?**
+**¿Sirve para tramitadores y flotas?**
 
-Sí. Cualquier flujo con fotos de vehículos (recepción en taller, tramitación de siniestros, inspecciones en campa) se clasifica igual por matrícula.
+Sí. Cualquier flujo con fotos de vehículos (tramitación de siniestros, inspecciones en campa, entregas y devoluciones) se clasifica igual por matrícula.
 
 **¿Qué es PeritoLab?**
 

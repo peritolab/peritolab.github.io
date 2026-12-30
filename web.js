@@ -68,7 +68,7 @@
   // Cifras que cuentan hasta su valor.
   var formato = new Intl.NumberFormat("es-ES");
   var cifras = document.querySelectorAll("[data-count]");
-  function contar(el) {
+  function animarCifra(el) {
     var fin = Number(el.getAttribute("data-count"));
     var antes = el.getAttribute("data-prefix") || "";
     var despues = el.getAttribute("data-suffix") || "";
@@ -85,11 +85,11 @@
   }
   if ("IntersectionObserver" in window) {
     var ojoCifras = new IntersectionObserver(function (entradas) {
-      entradas.forEach(function (e) { if (e.isIntersecting) { contar(e.target); ojoCifras.unobserve(e.target); } });
+      entradas.forEach(function (e) { if (e.isIntersecting) { animarCifra(e.target); ojoCifras.unobserve(e.target); } });
     }, { threshold: 0.5 });
     cifras.forEach(function (el) { ojoCifras.observe(el); });
   } else {
-    cifras.forEach(contar);
+    cifras.forEach(animarCifra);
   }
 
   // Precios: mensual / anual.
@@ -182,21 +182,20 @@
   // Qué programa baja un enlace: los botones van a «descarga.html?app=…» (o, en esa página, al instalador).
   var appDe = function (href) {
     href = href || "";
-    var m = /descarga\.html\?app=(matriculas|compresor|conversor|taller)\b/.exec(href);
+    var m = /descarga\.html\?app=(matriculas|compresor|conversor)\b/.exec(href);
     if (m) return m[1];
     if (!/-instalador\.exe$/.test(href)) return "";
-    return /PeritoLabCompresor/.test(href) ? "compresor" : /PeritoLabConversor/.test(href) ? "conversor" : /PeritoLabTaller/.test(href) ? "taller" : "matriculas";
+    return /PeritoLabCompresor/.test(href) ? "compresor" : /PeritoLabConversor/.test(href) ? "conversor" : "matriculas";
   };
-  var NOMBRES = {matriculas: "PeritoLab Matrículas", compresor: "PeritoLab Compresor", conversor: "PeritoLab Conversor", taller: "PeritoLab Taller"};
+  var NOMBRES = {matriculas: "PeritoLab Matrículas", compresor: "PeritoLab Compresor", conversor: "PeritoLab Conversor"};
   var INSTALADOR = {
     matriculas: "https://github.com/jositofidigym/organizador-matriculas/releases/latest/download/OrganizadorMatriculas-instalador.exe",
     compresor: "https://github.com/jositofidigym/organizador-matriculas/releases/download/compresor/PeritoLabCompresor-instalador.exe",
-    conversor: "https://github.com/jositofidigym/organizador-matriculas/releases/download/conversor/PeritoLabConversor-instalador.exe",
-    taller: "https://github.com/jositofidigym/organizador-matriculas/releases/download/taller/PeritoLabTaller-instalador.exe"
+    conversor: "https://github.com/jositofidigym/organizador-matriculas/releases/download/conversor/PeritoLabConversor-instalador.exe"
   };
   // La página de cada programa: es lo que se manda uno mismo para abrirlo en el ordenador.
   var paginaDe = function (app) {
-    return location.origin + location.pathname.replace(/[^/]*$/, "") + (app === "taller" ? "talleres.html" : app + ".html");
+    return location.origin + location.pathname.replace(/[^/]*$/, "") + app + ".html";
   };
   // Copiar el enlace: dentro de Instagram o Facebook el correo muchas veces no se abre.
   var botonCopiar = function (enlace) {
@@ -249,6 +248,7 @@
   // cookies ni saber quién (no se manda nada de la persona). Si falla, da igual: el enlace va igual.
   var SERVIDOR = "https://script.google.com/macros/s/AKfycbwk8DVIqnZSsnwD-isQgQ47Sm8-2EPF5_GBAOzU3WP5tvVi-AUBBugEx9DnXpnT9kc/exec";
   var contar = function (clave) {
+    if (!publicada) return;
     try {
       fetch(SERVIDOR + "?accion=clic&k=" + encodeURIComponent(clave) + "&n=0",
             {mode: "no-cors", keepalive: true, credentials: "omit"}).catch(function () {});
@@ -342,11 +342,9 @@
     var app = paginaActual === "descarga" ? "" : appDe(href);  // en la de descarga, «otra vez» no es un clic nuevo
     var boton = app === "compresor" ? "descarga_compresor"
       : app === "conversor" ? "descarga_conversor"
-      : app === "taller" ? "descarga_taller"
       : app ? "descarga"
       : /^mailto:/.test(href) && /subject=Demo/.test(href) ? "demo"
       : /^mailto:/.test(href) ? "contacto"
-      : /^talleres\.html/.test(href) && paginaActual !== "talleres" ? "ver_talleres"
       : /(^|\/)video\.html/.test(href) ? "video"
       : /#precios$/.test(href) ? "precios"
       : /^matriculas\.html($|#)/.test(href) && paginaActual !== "matriculas" ? "ver_matriculas"
@@ -443,7 +441,7 @@
   // instalarlo (y el aviso azul de Windows). En el móvil no descarga nada: el programa es para Windows. Fuera de la
   // web publicada (pruebas en local) ni descarga ni cuenta.
   if (paginaActual === "descarga") {
-    var appDescarga = (/[?&]app=(matriculas|compresor|conversor|taller)\b/.exec(location.search) || [])[1];
+    var appDescarga = (/[?&]app=(matriculas|compresor|conversor)\b/.exec(location.search) || [])[1];
     var poner = function (clave, html) {
       var el = document.querySelector('[data-descarga="' + clave + '"]');
       if (el) el.innerHTML = html;
@@ -469,63 +467,16 @@
           poner("paso2b", "Suelta la carpeta con las fotos de hoy, o prueba antes con el lote de ejemplo que trae.");
           poner("paso3", "Confirma lo dudoso. Tus 30 días de prueba empiezan ahora, sin tarjeta.");
         }
-        if (appDescarga === "taller") {
-          poner("paso2", "Conecta el móvil");
-          poner("paso2b", "El asistente te guía: las fotos que suba el móvil a OneDrive o Drive llegarán solas a la aplicación.");
-          poner("paso3", "Si la descargas durante el programa piloto, la tienes gratis.");
-        }
         if (publicada) {
           var marca = "peritolab_descarga_" + appDescarga, ya = false;
           try { ya = sessionStorage.getItem(marca) === "1"; sessionStorage.setItem(marca, "1"); } catch (e) { ya = false; }
           if (!ya) {
-            contar(appDescarga === "compresor" ? "w:descarga_compresor" : appDescarga === "conversor" ? "w:descarga_conversor" : appDescarga === "taller" ? "w:descarga_taller" : "w:descarga");
+            contar(appDescarga === "compresor" ? "w:descarga_compresor" : appDescarga === "conversor" ? "w:descarga_conversor" : "w:descarga");
             setTimeout(function () { location.href = exe; }, 600);
           }
         }
       }
     }
-  }
-
-  // El formulario del piloto de talleres: va al servidor, que lo apunta en Gestión como posible cliente «interesado» y
-  // nos avisa por correo. Solo desde la web publicada: en pruebas no se manda nada.
-  var formPiloto = document.getElementById("form-piloto");
-  if (formPiloto) {
-    formPiloto.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      var estado = formPiloto.querySelector(".aviso-form"), boton = formPiloto.querySelector('button[type="submit"]');
-      var decir = function (texto, bien, campo) {
-        estado.hidden = false;
-        estado.className = "aviso-form " + (bien ? "ok" : "mal");
-        estado.textContent = texto;
-        if (campo) formPiloto.elements[campo].focus();
-      };
-      var d = {accion: "piloto_taller", acepta: formPiloto.elements.acepta.checked};
-      ["taller", "contacto", "correo", "telefono", "ciudad", "coches", "web"].forEach(function (n) {
-        d[n] = String(formPiloto.elements[n].value || "").trim();
-      });
-      if (!d.taller) return decir("Pon el nombre del taller.", false, "taller");
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.correo)) return decir("Revisa el correo: así no podemos escribirte.", false, "correo");
-      if (!d.acepta) return decir("Para apuntarte, marca la casilla de la privacidad.", false, "acepta");
-      if (!publicada) return decir("Vista previa: en la web publicada esto se enviaría.", true);
-      boton.disabled = true;
-      var texto = boton.textContent;
-      boton.textContent = "Enviando…";
-      var acabar = function () { boton.disabled = false; boton.textContent = texto; };
-      fetch(SERVIDOR, {method: "POST", body: JSON.stringify(d), credentials: "omit",
-                       headers: {"Content-Type": "text/plain;charset=utf-8"}})
-        .then(function (r) { return r.json(); })
-        .then(function (r) {
-          acabar();
-          if (!r || !r.ok) throw new Error((r && r.error) || "sin respuesta");
-          formPiloto.reset();
-          decir("¡Recibido! Te escribimos en 48 horas laborables.", true);
-          evento("clic", "piloto");
-        })
-        .catch(function () {
-          acabar();
-          decir("No se ha podido enviar. Escríbenos a contacto.peritolab@gmail.com y te apuntamos.", false);
-        });
-    });
   }
 
   // Calculadora de Matrículas: fotos al día × días × 4 segundos por foto (como la aplicación).

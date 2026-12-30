@@ -52,7 +52,7 @@ Funciones
 
 ## Lo necesario para enviar el reportaje de un siniestro
 
-Para peritos de automóvil, daños, hogar e industriales, y para talleres y tramitadores de siniestros.
+Para peritos de automóvil, daños, hogar e industriales, y para tramitadores de siniestros.
 
 ### Hasta un 80 % menos
 
@@ -158,7 +158,7 @@ Ninguna de tus fotos. Solo tu correo, la versión que usas y cuántas fotos llev
 
 **¿Sirve para peritos de otros ramos?**
 
-Sí. Funciona con cualquier foto: peritaciones de automóvil, daños, hogar o industriales, y también para talleres y tramitadores que envían fotos a las compañías.
+Sí. Funciona con cualquier foto: peritaciones de automóvil, daños, hogar o industriales, y también para tramitadores que envían fotos a las compañías.
 
 **¿En qué ordenadores funciona?**
 

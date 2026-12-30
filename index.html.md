@@ -2,7 +2,7 @@
 
 > Software para peritos y gabinetes periciales: clasifica el reportaje fotográfico por matrícula y prepara las fotos para la plataforma de la aseguradora.
 
-Software para peritos, gabinetes y talleres · hecho en España
+Software para peritos y gabinetes · hecho en España
 
 PeritoLab lee la matrícula de cada foto, separa la jornada por coche y prepara el reportaje en PDF. Todo en tu ordenador: ninguna foto sale de él.
 
@@ -10,7 +10,7 @@ PeritoLab lee la matrícula de cada foto, separa la jornada por coche y prepara 
 
 Windows 10 y 11 · sin tarjeta · procesado local
 
-[Peritos y gabinetes](https://peritolab.es/matriculas.html) [Talleres](https://peritolab.es/talleres.html) [Tramitadores y flotas](https://peritolab.es/#flotas)
+[Peritos y gabinetes](https://peritolab.es/matriculas.html) [Tramitadores y flotas](https://peritolab.es/#flotas)
 
 [Vídeo: PeritoLab Matrículas: todo el trabajo con las fotos, en una app](https://peritolab.es/video/inicio.mp4)
 
@@ -33,14 +33,6 @@ Peritos y gabinetes
 Una carpeta por matrícula, las fotos renombradas, el informe en PDF con tus plantillas y la actividad de todo el gabinete.
 
 [Ver PeritoLab Matrículas →](https://peritolab.es/matriculas.html)
-
-PeritoLab Taller · gratis en el piloto
-
-### Recepción con fotos que te defienden
-
-Las fotos del móvil llegan solas al ordenador del taller, se ordenan por matrícula y salen en una hoja de recepción que firma el cliente.
-
-[Ver PeritoLab Taller →](https://peritolab.es/talleres.html)
 
 Tramitadores y flotas
 
@@ -74,7 +66,7 @@ Procesado local, originales intactos y resultados que puedes comprobar.
 
 30 días gratis
 
-Clasifica la jornada por matrícula y crea el reportaje fotográfico en PDF. Para peritos, gabinetes y talleres.
+Clasifica la jornada por matrícula y crea el reportaje fotográfico en PDF. Para peritos y gabinetes.
 
 [Probar Matrículas](https://peritolab.es/descarga.html?app=matriculas) [Saber más](https://peritolab.es/matriculas.html)
 
@@ -211,7 +203,7 @@ Guía
 
 [Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 
-Más guías: [Cómo ordenar las fotos por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html) · [Cómo renombrar muchas fotos a la vez en Windows](https://peritolab.es/guia-renombrar-fotos-lotes.html) · [Hoja de recepción de vehículos en el taller: qué debe incluir](https://peritolab.es/guia-hoja-recepcion-vehiculos-taller.html) · [Cómo quitar la ubicación GPS de las fotos antes de enviarlas](https://peritolab.es/guia-quitar-gps-fotos.html) · [Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso](https://peritolab.es/guia-reportaje-fotografico-pericial.html) · [Programa para las fotos del peritaje: qué mirar antes de elegirlo](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html) · [qué fotos hacer en un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html) · [organizar las fotos por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html) · [reducir el peso para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html) · [fotos HEIC del iPhone a JPG](https://peritolab.es/guia-fotos-heic-iphone.html)
+Más guías: [Cómo ordenar las fotos por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html) · [Cómo renombrar muchas fotos a la vez en Windows](https://peritolab.es/guia-renombrar-fotos-lotes.html) · [Cómo quitar la ubicación GPS de las fotos antes de enviarlas](https://peritolab.es/guia-quitar-gps-fotos.html) · [Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso](https://peritolab.es/guia-reportaje-fotografico-pericial.html) · [Programa para las fotos del peritaje: qué mirar antes de elegirlo](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html) · [qué fotos hacer en un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html) · [organizar las fotos por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html) · [reducir el peso para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html) · [fotos HEIC del iPhone a JPG](https://peritolab.es/guia-fotos-heic-iphone.html)
 
 [Ver todas las guías →](https://peritolab.es/guias.html)
 

@@ -2,7 +2,7 @@
 
 > Lista de las fotos de un peritaje de automóvil: identificación, generales y de detalle, cómo fotografiar los daños para que se vean y qué conservar.
 
-Publicado el 11 de octubre de 2026 · actualizado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+Publicado el 11 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
 
 Un buen reportaje fotográfico tiene tres bloques que no pueden faltar: las fotos que identifican el vehículo, las generales que sitúan los daños y las de detalle que los miden. Sin cualquiera de ellos, la valoración por fotografía no tiene garantías. Esta guía repasa qué hacer en cada bloque, en qué orden y cómo conseguir que el daño se vea de verdad en la foto.
 
@@ -87,7 +87,7 @@ Conserva siempre los archivos originales, con su fecha y hora de captura. Son la
 
 ## Del móvil al expediente
 
-Al final de la jornada tienes todas estas fotos de muchos vehículos mezcladas en el móvil. [PeritoLab Matrículas](https://peritolab.es/matriculas.html) lee la matrícula de cada foto, une las de cada vehículo por el orden en que se hicieron y crea una carpeta por matrícula. Después, de cada vehículo puede sacar el reportaje fotográfico en PDF para el expediente, con la portada con los datos del siniestro y las fotos en el orden y la orientación que elijas. Todo se hace en tu ordenador, sin subir las fotos a ningún sitio. Si trabajas en un taller, las fotos de los daños al recibir el coche van en la [hoja de recepción del vehículo](https://peritolab.es/guia-hoja-recepcion-vehiculos-taller.html).
+Al final de la jornada tienes todas estas fotos de muchos vehículos mezcladas en el móvil. [PeritoLab Matrículas](https://peritolab.es/matriculas.html) lee la matrícula de cada foto, une las de cada vehículo por el orden en que se hicieron y crea una carpeta por matrícula. Después, de cada vehículo puede sacar el reportaje fotográfico en PDF para el expediente, con la portada con los datos del siniestro y las fotos en el orden y la orientación que elijas. Todo se hace en tu ordenador, sin subir las fotos a ningún sitio.
 
 **PeritoLab Matrículas**
 

@@ -2,7 +2,7 @@
 
 > Tu descarga de PeritoLab ha empezado: cómo instalarlo y por dónde empezar.
 
-Elige el programa: [PeritoLab Matrículas](https://github.com/jositofidigym/organizador-matriculas/releases/latest/download/OrganizadorMatriculas-instalador.exe) (30 días gratis), [Compresor](https://github.com/jositofidigym/organizador-matriculas/releases/download/compresor/PeritoLabCompresor-instalador.exe) o [Conversor](https://github.com/jositofidigym/organizador-matriculas/releases/download/conversor/PeritoLabConversor-instalador.exe) (gratis), o [PeritoLab Taller](https://github.com/jositofidigym/organizador-matriculas/releases/download/taller/PeritoLabTaller-instalador.exe) (gratis durante el piloto). Para Windows 10 y 11.
+Elige el programa: [PeritoLab Matrículas](https://github.com/jositofidigym/organizador-matriculas/releases/latest/download/OrganizadorMatriculas-instalador.exe) (30 días gratis), [Compresor](https://github.com/jositofidigym/organizador-matriculas/releases/download/compresor/PeritoLabCompresor-instalador.exe) o [Conversor](https://github.com/jositofidigym/organizador-matriculas/releases/download/conversor/PeritoLabConversor-instalador.exe) (gratis). Para Windows 10 y 11.
 
 1. **Abre el instalador** Está en la carpeta Descargas: ábrelo con doble clic y sigue los pasos.
 2. **Arrastra las fotos** Abre el programa y suelta la carpeta con las fotos de hoy.

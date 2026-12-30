@@ -2,7 +2,7 @@
 
 > Aviso legal de PeritoLab: quién es el responsable, qué hacen sus aplicaciones y qué datos tratan.
 
-Última actualización: 9 de octubre de 2026
+Última actualización: 30 de diciembre de 2026
 
 ## 1. Quién es el titular
 
@@ -13,7 +13,7 @@ Esta web y las aplicaciones **PeritoLab Matrículas**, **PeritoLab Compresor** y
 - NIF: **49796081T**
 - Domicilio: **Avenida Pintor Felo Monzón, 43, 35019 Las Palmas de Gran Canaria (Las Palmas)**
 - Correo: **contacto.peritolab@gmail.com**
-- Actividad: desarrollo y venta de programas informáticos para peritos y talleres
+- Actividad: desarrollo y venta de programas informáticos para peritos y gabinetes periciales
 
 ## 2. Para qué es esta web
 

@@ -2,7 +2,7 @@
 
 > Cómo separar las fotos de un peritaje en una carpeta por vehículo: método manual, consejos para no equivocarse y cómo hacerlo automático con la matrícula.
 
-Publicado el 9 de octubre de 2026 · actualizado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+Publicado el 9 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
 
 Un perito de automóvil puede volver de una campa o de una ronda de talleres con cientos de fotos en el móvil: decenas de vehículos, todos mezclados y con nombres como IMG_4581.HEIC. Antes de redactar nada hay que separarlas, una carpeta por vehículo, y es uno de los trabajos más pesados del día. Esta guía explica cómo hacerlo bien, a mano o de forma automática.
 
@@ -36,7 +36,7 @@ Esto es lo que hace PeritoLab Matrículas: lee la matrícula de cada foto y sepa
 
 ## La forma automática
 
-[PeritoLab Matrículas](https://peritolab.es/matriculas.html) hace este trabajo en tu ordenador: lee la matrícula de cada foto, une las fotos de cada vehículo por el orden en que se hicieron y crea una carpeta por matrícula. Antes de copiar nada te enseña el resultado para que revises lo que necesita tu criterio (un vehículo sin matrícula legible, dos coches muy parecidos). Las fotos no salen de tu ordenador en ningún momento.
+[PeritoLab Matrículas](https://peritolab.es/matriculas.html) hace este trabajo en tu ordenador: lee la matrícula de cada foto, une las fotos de cada vehículo por el orden en que se hicieron y crea una carpeta por matrícula. Antes de copiar nada te enseña el resultado para que revises lo que necesita tu criterio (un vehículo sin matrícula legible, dos coches muy parecidos). Las fotos no salen de tu ordenador en ningún momento. Si quieres ver qué lugar ocupa entre las demás herramientas del oficio, lo contamos en [los programas que usa un perito de automóvil](https://peritolab.es/guia-programas-peritos-automovil.html).
 
 **PeritoLab Matrículas**
 
@@ -53,9 +53,9 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 ## Sigue leyendo
 
-- [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 % en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
+- [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
+- [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
 - [**Programa para las fotos del peritaje: qué mirar antes de elegirlo** Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html)
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

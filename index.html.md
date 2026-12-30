@@ -195,6 +195,12 @@ Guías para peritos
 
 Guía
 
+### Programas para peritos de automóvil: qué tipos hay y cuál necesitas
+
+[Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
+
+Guía
+
 ### Cadena de custodia de las fotos del peritaje: la huella SHA-256
 
 [Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
@@ -205,13 +211,7 @@ Guía
 
 [Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 
-Guía
-
-### Cómo ordenar las fotos por fecha de captura en Windows
-
-[Por qué las fotos del peritaje salen desordenadas por nombre y cómo ordenarlas en Windows por la fecha en que se hicieron, sin instalar nada.](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html)
-
-Más guías: [Cómo renombrar muchas fotos a la vez en Windows](https://peritolab.es/guia-renombrar-fotos-lotes.html) · [Hoja de recepción de vehículos en el taller: qué debe incluir](https://peritolab.es/guia-hoja-recepcion-vehiculos-taller.html) · [Cómo quitar la ubicación GPS de las fotos antes de enviarlas](https://peritolab.es/guia-quitar-gps-fotos.html) · [Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso](https://peritolab.es/guia-reportaje-fotografico-pericial.html) · [Programa para las fotos del peritaje: qué mirar antes de elegirlo](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html) · [qué fotos hacer en un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html) · [organizar las fotos por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html) · [reducir el peso para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html) · [fotos HEIC del iPhone a JPG](https://peritolab.es/guia-fotos-heic-iphone.html)
+Más guías: [Cómo ordenar las fotos por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html) · [Cómo renombrar muchas fotos a la vez en Windows](https://peritolab.es/guia-renombrar-fotos-lotes.html) · [Hoja de recepción de vehículos en el taller: qué debe incluir](https://peritolab.es/guia-hoja-recepcion-vehiculos-taller.html) · [Cómo quitar la ubicación GPS de las fotos antes de enviarlas](https://peritolab.es/guia-quitar-gps-fotos.html) · [Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso](https://peritolab.es/guia-reportaje-fotografico-pericial.html) · [Programa para las fotos del peritaje: qué mirar antes de elegirlo](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html) · [qué fotos hacer en un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html) · [organizar las fotos por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html) · [reducir el peso para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html) · [fotos HEIC del iPhone a JPG](https://peritolab.es/guia-fotos-heic-iphone.html)
 
 [Ver todas las guías →](https://peritolab.es/guias.html)
 

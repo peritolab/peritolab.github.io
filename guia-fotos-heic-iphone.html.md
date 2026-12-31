@@ -1,14 +1,27 @@
-# Fotos HEIC del iPhone en peritaje: qué son y cómo pasarlas a JPG
+# Fotos HEIC del iPhone a JPG para peritaje · PeritoLab
 
 > Qué es el formato HEIC del iPhone, por qué da problemas en peritaje y cómo pasar las fotos a JPG en Windows, gratis y sin subirlas a ninguna web.
 
-Publicado el 9 de octubre de 2026 · actualizado el 31 de diciembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Fotos HEIC del iPhone en peritaje: qué son y cómo pasarlas a JPG
+
+Publicado el 9 de octubre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 Si haces las fotos de peritaje con un iPhone, es muy probable que se guarden como HEIC y no como JPG. Es un formato que ocupa menos, pero da problemas al abrirlas en Windows y al subirlas a algunas plataformas de las aseguradoras.
 
 ![La plataforma de peritación rechaza tres fotos HEIC del iPhone por formato no admitido y acepta las mismas fotos convertidas a JPG](https://peritolab.es/img/fotos-heic-plataforma-rechaza.svg)
 
 El mismo reportaje, rechazado en HEIC y aceptado en JPG.
+
+**En esta guía**
+
+- [Qué es el formato HEIC](https://peritolab.es/guia-fotos-heic-iphone.html#que-es-el-formato-heic)
+- [Cómo hacer que el iPhone saque JPG desde el principio](https://peritolab.es/guia-fotos-heic-iphone.html#como-hacer-que-el-iphone-saque)
+- [Pasar a JPG una o dos fotos con lo que trae Windows](https://peritolab.es/guia-fotos-heic-iphone.html#pasar-a-jpg-una-o-dos)
+- [Pasar a JPG una carpeta entera de fotos HEIC](https://peritolab.es/guia-fotos-heic-iphone.html#pasar-a-jpg-una-carpeta-entera)
+- [Qué comprobar después de convertir](https://peritolab.es/guia-fotos-heic-iphone.html#que-comprobar-despues-de-convertir)
+- [Un aviso sobre las webs de conversión](https://peritolab.es/guia-fotos-heic-iphone.html#un-aviso-sobre-las-webs-de)
 
 ## Qué es el formato HEIC
 
@@ -27,7 +40,9 @@ Si pasas las fotos al ordenador con el cable, también puedes ir a **Ajustes →
 
 Para una foto suelta no necesitas instalar un programa:
 
-1. Haz clic derecho sobre la foto HEIC y elige **Abrir con → Paint**. 2. Ve a **Archivo → Guardar como → Imagen JPEG**. 3. Guárdala con otro nombre o en otra carpeta y conserva la HEIC original.
+1. Haz clic derecho sobre la foto HEIC y elige **Abrir con → Paint**.
+2. Ve a **Archivo → Guardar como → Imagen JPEG**.
+3. Guárdala con otro nombre o en otra carpeta y conserva la HEIC original.
 
 Si Paint no la abre o la enseña en blanco, a ese Windows le falta alguna de las extensiones de arriba. También puedes abrirla con la aplicación **Fotos** y buscar la opción de guardar una copia en JPG.
 
@@ -55,7 +70,7 @@ Y no borres las HEIC: son las fotos tal como salieron del móvil. Guárdalas apa
 
 ## Un aviso sobre las webs de conversión
 
-Hay webs que convierten HEIC a JPG gratis, pero para eso subes las fotos a un servidor ajeno. En un peritaje esas fotos son datos de un siniestro (matrículas, a veces personas o direcciones). Es mejor convertirlas en tu propio ordenador.
+Hay webs que convierten HEIC a JPG gratis, pero para eso subes las fotos a un servidor ajeno. En un peritaje esas fotos son datos de un siniestro (matrículas, a veces personas o direcciones). Es mejor convertirlas en tu propio ordenador. Si quieres ver qué más cuenta una foto sin que se note, [comprueba si lleva la ubicación](https://peritolab.es/guia-quitar-gps-fotos.html#comprobar-ubicacion).
 
 **PeritoLab Conversor**
 
@@ -74,7 +89,7 @@ Para Windows 10 y 11 · gratis
 
 ## Sigue leyendo
 
-- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
+- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Junta aquí tus fotos en un PDF, una por página, sin instalar nada ni subirlas a ninguna web. Y cómo hacerlo con Windows y con muchas carpetas a la vez.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 - [**Cómo renombrar muchas fotos a la vez en Windows** Cómo cambiar el nombre de muchas fotos a la vez en Windows: con el Explorador, con PowerRename o en un solo paso con el formato, sin desordenarlas.](https://peritolab.es/guia-renombrar-fotos-lotes.html)
 - [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 

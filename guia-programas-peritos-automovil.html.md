@@ -1,10 +1,30 @@
-# Programas para peritos de automóvil: qué tipos hay y cuál necesitas
+# Programas para peritos de automóvil: cuál usar · PeritoLab
 
 > Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.
 
-Publicado el 30 de diciembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Programas para peritos de automóvil: qué tipos hay y cuál necesitas
+
+Publicado el 30 de diciembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 No hay un único programa para peritos de automóvil: un expediente suele pasar por varios, y cada uno resuelve una parte. Uno valora la reparación, otro mueve el encargo, otro ordena las fotos y otro da forma al informe. Saber qué hace cada tipo te ahorra pagar dos veces por lo mismo y, sobre todo, descubrir en qué parte del trabajo sigues haciéndolo todo a mano. Esta guía los repasa uno a uno y termina con una forma sencilla de decidir cuál te falta.
+
+![Los cinco tipos de programa por los que pasa un expediente de peritación: la plataforma de la aseguradora, la valoración de daños, las fotos, el informe y la gestión del gabinete](https://peritolab.es/img/programas-peritos-automovil.svg)
+
+Los cinco tipos de programa de un expediente. PeritoLab cubre las fotos y el reportaje.
+
+**En esta guía**
+
+- [Los tipos de programa, de un vistazo](https://peritolab.es/guia-programas-peritos-automovil.html#los-tipos-de-programa-de-un)
+- [1. Programas de valoración de daños](https://peritolab.es/guia-programas-peritos-automovil.html#programas-de-valoracion-de-danos)
+- [2. La plataforma de la aseguradora](https://peritolab.es/guia-programas-peritos-automovil.html#la-plataforma-de-la-aseguradora)
+- [3. Programas de gestión del gabinete](https://peritolab.es/guia-programas-peritos-automovil.html#programas-de-gestion-del-gabinete)
+- [4. Programas para las fotos del peritaje](https://peritolab.es/guia-programas-peritos-automovil.html#programas-para-las-fotos-del-peritaje)
+- [5. Programas para el informe y el reportaje fotográfico](https://peritolab.es/guia-programas-peritos-automovil.html#programas-para-el-informe-y-el)
+- [En tu ordenador o en la nube](https://peritolab.es/guia-programas-peritos-automovil.html#en-tu-ordenador-o-en-la)
+- [Cómo saber cuál te falta](https://peritolab.es/guia-programas-peritos-automovil.html#como-saber-cual-te-falta)
+- [Una combinación que funciona](https://peritolab.es/guia-programas-peritos-automovil.html#una-combinacion-que-funciona)
 
 ## Los tipos de programa, de un vistazo
 
@@ -71,7 +91,11 @@ No hay una respuesta buena para todo. Para la agenda compartida, la nube es cóm
 
 Antes de pedir demostraciones, haz esta prueba con una semana normal:
 
-1. **Apunta qué haces a mano** en cada expediente y cuántos minutos te lleva: separar fotos, cambiarles el nombre, reducir su peso, montar el reportaje, copiar datos de un sitio a otro. 2. **Suma por tareas**, no por expedientes. La que más pese es la que tienes que resolver primero. 3. **Mira si ya pagas algo que la haga.** A veces la función está en un programa que usas a medias. 4. **Si no, busca uno que haga esa tarea bien**, aunque no haga las demás. Un programa que promete todo suele obligarte a cambiar tu forma de trabajar. 5. **Pruébalo con un trabajo real tuyo**, con sus casos difíciles, y vuelve a medir.
+1. **Apunta qué haces a mano** en cada expediente y cuántos minutos te lleva: separar fotos, cambiarles el nombre, reducir su peso, montar el reportaje, copiar datos de un sitio a otro.
+2. **Suma por tareas**, no por expedientes. La que más pese es la que tienes que resolver primero.
+3. **Mira si ya pagas algo que la haga.** A veces la función está en un programa que usas a medias.
+4. **Si no, busca uno que haga esa tarea bien**, aunque no haga las demás. Un programa que promete todo suele obligarte a cambiar tu forma de trabajar.
+5. **Pruébalo con un trabajo real tuyo**, con sus casos difíciles, y vuelve a medir.
 
 Si la tarea que más pesa son las fotos, la [calculadora de tiempo](https://peritolab.es/matriculas.html#calculadora) te dice cuánto supone al mes con tus propios números.
 
@@ -103,7 +127,7 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 - [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
 - [**Programa para las fotos del peritaje: qué mirar antes de elegirlo** Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html)
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

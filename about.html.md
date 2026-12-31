@@ -1,6 +1,6 @@
 # Sobre PeritoLab
 
-> Quién hace PeritoLab: software para Windows para peritos de automóvil y gabinetes, nacido en un gabinete pericial de Canarias. Qué programas hace y cómo trabaja.
+> Quién hace PeritoLab, el software para peritos de automóvil que nació en un gabinete pericial de Canarias: qué programas hace y cómo trabaja con las fotos.
 
 PeritoLab hace programas para Windows que resuelven el trabajo con las fotos de los vehículos: separarlas por matrícula, prepararlas para la plataforma de la aseguradora y montar el reportaje fotográfico del informe pericial. Es software desarrollado en España para peritos de automóvil y gabinetes periciales.
 
@@ -8,7 +8,7 @@ PeritoLab hace programas para Windows que resuelven el trabajo con las fotos de 
 
 PeritoLab Matrículas nació dentro de un gabinete pericial de Canarias, GPFIAL S.L.P., que hace peritaciones de automóvil para aseguradoras y flotas. Cada jornada volvía con cientos de fotos de muchos vehículos, de varios peritos y de varios móviles, y alguien tenía que separarlas a mano antes de empezar cada expediente. La aplicación es la herramienta que el propio gabinete necesitaba.
 
-Antes de usarla en el día a día se probó con su archivo real de 2025 y 2026, tal como salió de los móviles y de las cámaras: **56.963 fotos de 1.866 vehículos**, con más del 99 % de las fotos en la carpeta de su vehículo. Lo cuenta con sus números el [caso real de GPFIAL](https://peritolab.es/guia-caso-gpfial.html).
+Antes de usarla en el día a día se probó con su archivo real de 2025 y 2026, tal como salió de los móviles y de las cámaras: **56.963 fotos de 1.866 vehículos**, con más del 99 % de las fotos en la carpeta de su vehículo. Lo cuenta con sus números el [caso real de GPFIAL](https://peritolab.es/guia-caso-gpfial.html), y cómo se usa por dentro, los vídeos de nuestro [canal de YouTube](https://www.youtube.com/@PeritoLab).
 
 ## Qué programas hacemos
 
@@ -17,6 +17,8 @@ Antes de usarla en el día a día se probó con su archivo real de 2025 y 2026, 
 - **PeritoLab Conversor**, gratis: convierte las fotos HEIC del iPhone a JPG, PNG, WebP, TIFF o PDF conservando su fecha. [Ver el Conversor](https://peritolab.es/conversor.html).
 
 Todos funcionan en Windows 10 y 11 (64 bits) y se descargan desde la [página de descarga](https://peritolab.es/descarga.html).
+
+Para cuatro tareas sueltas no hace falta instalar nada: la web trae [herramientas que funcionan en el navegador](https://peritolab.es/guias.html#herramientas) para comprobar si una foto lleva la ubicación, calcular su huella SHA-256, juntar fotos en un PDF y reducir su peso. Tampoco suben las fotos a ningún sitio.
 
 ## Cómo trabajamos
 

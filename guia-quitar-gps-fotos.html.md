@@ -1,14 +1,38 @@
+# Quitar el GPS de las fotos antes de enviarlas · PeritoLab
+
+> Comprueba aquí si tus fotos guardan dónde se hicieron y descarga una copia sin el GPS. Y cómo quitarlo en Windows, iPhone y Android antes de enviarlas.
+
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
 # Cómo quitar la ubicación GPS de las fotos antes de enviarlas
 
-> Cómo saber si una foto guarda dónde se hizo y quitar la ubicación GPS en Windows, iPhone y Android antes de enviar las fotos de un siniestro.
+Publicado el 4 de noviembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
-Publicado el 4 de noviembre de 2026 · actualizado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+Casi todas las fotos que haces con el móvil guardan dentro el punto exacto donde se hicieron. No se ve en la imagen, pero viaja con el archivo: en el correo, en la plataforma de la aseguradora y en cualquier sitio donde acabe la foto. En un peritaje eso puede decir dónde vive el asegurado, dónde guarda el vehículo o dónde está el taller. Aquí puedes comprobarlo con tus fotos. Más abajo tienes cómo quitarla en Windows, en el iPhone y en Android, y cuándo conviene conservarla.
 
-Casi todas las fotos que haces con el móvil guardan dentro el punto exacto donde se hicieron. No se ve en la imagen, pero viaja con el archivo: en el correo, en la plataforma de la aseguradora y en cualquier sitio donde acabe la foto. En un peritaje eso puede decir dónde vive el asegurado, dónde guarda el vehículo o dónde está el taller. Esta guía explica cómo comprobar si una foto lleva la ubicación, cómo quitarla en Windows, en el iPhone y en Android, y cómo hacerlo de una vez con todo un reportaje.
+## Compruébalo aquí: ¿tus fotos llevan la ubicación?
+
+Elige una o varias fotos JPG o HEIC. Te decimos cuáles guardan dónde se hicieron y, si quieres, descargas una copia sin la ubicación, con la misma calidad, su fecha y su hora.
+
+**Elige tus fotos** o arrástralas aquí
+
+Las fotos no se suben a ningún sitio: se leen en tu propio ordenador o móvil. Compruébalo desconectando internet: sigue funcionando.
 
 ![La misma foto de un siniestro antes y después de quitarle la ubicación: antes guarda las coordenadas GPS del sitio donde se hizo; después ya no, y la fecha, la hora y el móvil se quedan](https://peritolab.es/img/quitar-gps-fotos.svg)
 
 La misma foto, sin dónde se hizo y con su fecha y su hora.
+
+**En esta guía**
+
+- [Qué guarda una foto además de la imagen](https://peritolab.es/guia-quitar-gps-fotos.html#que-guarda-una-foto-ademas-de)
+- [Cuándo conviene quitarla y cuándo no](https://peritolab.es/guia-quitar-gps-fotos.html#cuando-conviene-quitarla-y-cuando-no)
+- [Cómo saber si una foto lleva la ubicación](https://peritolab.es/guia-quitar-gps-fotos.html#como-saber-si-una-foto-lleva)
+- [Cómo quitarla en Windows, sin instalar nada](https://peritolab.es/guia-quitar-gps-fotos.html#como-quitarla-en-windows-sin-instalar)
+- [Cómo evitar que el móvil la guarde](https://peritolab.es/guia-quitar-gps-fotos.html#como-evitar-que-el-movil-la)
+- [Cuidado con los atajos](https://peritolab.es/guia-quitar-gps-fotos.html#cuidado-con-los-atajos)
+- [Quitar la ubicación de todo el reportaje de una vez](https://peritolab.es/guia-quitar-gps-fotos.html#quitar-la-ubicacion-de-todo-el)
+- [En resumen](https://peritolab.es/guia-quitar-gps-fotos.html#en-resumen)
+- [Fuentes](https://peritolab.es/guia-quitar-gps-fotos.html#fuentes)
 
 ## Qué guarda una foto además de la imagen
 
@@ -35,7 +59,11 @@ En el iPhone, abre la foto en la app Fotos y desliza hacia arriba: si tiene ubic
 
 Windows trae una opción para borrar estos datos. Funciona con las fotos JPG; con las HEIC del iPhone no aparece, así que antes hay que pasarlas a JPG (lo explicamos en la guía de las [fotos HEIC del iPhone](https://peritolab.es/guia-fotos-heic-iphone.html)).
 
-1. Selecciona las fotos en el Explorador (puedes marcar varias a la vez). 2. Clic derecho, **Propiedades** y pestaña **Detalles**. 3. Abajo, pulsa **Quitar propiedades e información personal**. 4. Elige **Quitar las siguientes propiedades de este archivo** y marca solo los campos del apartado GPS (latitud, longitud y altitud). Así la fecha se queda. 5. Pulsa **Aceptar** y vuelve a mirar la pestaña Detalles para comprobar que el apartado GPS ya no está.
+1. Selecciona las fotos en el Explorador (puedes marcar varias a la vez).
+2. Clic derecho, **Propiedades** y pestaña **Detalles**.
+3. Abajo, pulsa **Quitar propiedades e información personal**.
+4. Elige **Quitar las siguientes propiedades de este archivo** y marca solo los campos del apartado GPS (latitud, longitud y altitud). Así la fecha se queda.
+5. Pulsa **Aceptar** y vuelve a mirar la pestaña Detalles para comprobar que el apartado GPS ya no está.
 
 La otra opción de esa ventana, **Crear una copia con todas las propiedades posibles quitadas**, deja intacto el original, pero borra también la fecha y el modelo del móvil. Para un peritaje suele ser demasiado.
 
@@ -56,6 +84,7 @@ Ten en cuenta que esto afecta a todas las fotos desde ese momento, también a la
 
 - **Enviar las fotos por WhatsApp** para «limpiarlas» no es buena idea: si las mandas como foto, pierden calidad; si las mandas como documento, llegan tal cual, con la ubicación.
 - **Las webs que quitan los metadatos** obligan a subir las fotos del siniestro a un servidor que no conoces. Es justo lo que querías evitar.
+- **Google Fotos no la quita** si la puso la cámara: solo deja cambiar o borrar las ubicaciones que añadiste tú o las que estimó Google. La de la cámara sigue en la foto.
 - **Hacer una captura de pantalla** de la foto quita la ubicación, pero también la fecha, la resolución y cualquier valor de la foto como prueba.
 
 ## Quitar la ubicación de todo el reportaje de una vez
@@ -70,6 +99,12 @@ Si no quieres que las fotos pierdan peso, [PeritoLab Conversor](https://peritola
 - Comprueba si la llevan en Propiedades, Detalles, en Windows, o deslizando hacia arriba en el móvil.
 - Quita la ubicación de las copias que envías y conserva los originales completos en tu archivo.
 - No borres la fecha: es lo que demuestra cuándo se hizo cada foto.
+
+## Fuentes
+
+- [Gestionar los metadatos de ubicación en Fotos](https://support.apple.com/es-es/guide/personal-safety/ips0d7a5df82/web), de Apple.
+- [Gestionar la ubicación de las fotos](https://support.google.com/photos/answer/6153599?hl=es), de Google.
+- [Reglamento (UE) 2016/679, general de protección de datos](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807), artículo 4.1, en el BOE.
 
 Para el resto del expediente, tienes también [qué fotos hacer en un peritaje de automóvil](https://peritolab.es/guia-fotos-peritaje-automovil.html) y cómo montar el [reportaje fotográfico del informe pericial](https://peritolab.es/guia-reportaje-fotografico-pericial.html).
 
@@ -90,9 +125,9 @@ Para Windows 10 y 11 · gratis
 
 ## Sigue leyendo
 
-- [**Cómo reducir el tamaño de las fotos para enviarlas a la aseguradora** Cómo reducir el tamaño de las fotos de un siniestro para la aseguradora o la plataforma de peritación sin perder detalle, y por qué quitar el GPS.](https://peritolab.es/guia-reducir-tamano-fotos.html)
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
-- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
+- [**Cómo reducir el tamaño de las fotos para enviarlas a la aseguradora** Reduce aquí el peso de tus fotos sin subirlas: cuánto pesan a cada tamaño, medido con 351 fotos reales de peritaje, y qué mirar antes de enviarlas.](https://peritolab.es/guia-reducir-tamano-fotos.html)
+- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Junta aquí tus fotos en un PDF, una por página, sin instalar nada ni subirlas a ninguna web. Y cómo hacerlo con Windows y con muchas carpetas a la vez.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

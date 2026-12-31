@@ -10,6 +10,8 @@ Arrastra fotos o carpetas y pásalas de HEIC a JPG, a PNG, WebP o TIFF, o júnta
 
 Windows 10 y 11 · gratuito y sin anuncios · procesado local
 
+¿Solo un PDF con unas fotos? [Júntalas aquí, sin instalar nada →](https://peritolab.es/guia-juntar-fotos-pdf.html#fotos-a-pdf)
+
 PeritoLab Conversor: 248 fotos HEIC pasadas a JPG con su fecha y sin GPS, sin tocar los originales
 
 [Vídeo: PeritoLab Conversor en 15 segundos](https://peritolab.es/video/conversor.mp4)

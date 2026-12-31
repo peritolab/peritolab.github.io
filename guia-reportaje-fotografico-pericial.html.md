@@ -1,14 +1,30 @@
-# Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso
+# Reportaje fotográfico pericial: cómo montarlo · PeritoLab
 
 > Cómo montar el reportaje fotográfico de un informe pericial: qué fotos elegir, en qué orden ponerlas, qué escribir en cada pie y cómo dejarlo en PDF.
 
-Publicado el 3 de noviembre de 2026 · actualizado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
 
-El reportaje fotográfico es la parte del informe que antes se mira y la que más se discute. Quien lo lee (la aseguradora, el taller, un abogado o un juez) no ha visto el vehículo: se forma su opinión con las páginas que le das. Un buen reportaje deja claro qué vehículo es, dónde está cada daño y cuánto es, sin que haga falta preguntarte nada. Esta guía explica cómo montarlo: qué fotos elegir, en qué orden ponerlas, qué escribir debajo de cada una y cómo dejarlo en un PDF listo para el expediente.
+# Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso
+
+Publicado el 3 de noviembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
+
+El reportaje fotográfico es la parte del informe que antes se mira y la que más se discute. Quien lo lee (la aseguradora, el taller, un abogado o un juez) no ha visto el vehículo: se forma su opinión con las páginas que le das. Un buen reportaje deja claro qué vehículo es, dónde está cada daño y cuánto es, sin que haga falta preguntarte nada. La ley lo pide a su manera: el dictamen va acompañado de los materiales adecuados para exponer el parecer del perito ([artículo 336.2 de la Ley de Enjuiciamiento Civil](https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a336)). Esta guía explica cómo montarlo: qué fotos elegir, en qué orden ponerlas, qué escribir debajo de cada una y cómo dejarlo en un PDF listo para el expediente.
 
 ![Los cuatro pasos del reportaje fotográfico de un informe pericial (separar las fotos por vehículo, elegirlas, ordenarlas y escribir el pie de cada una) y una página del PDF con la matrícula, una general y el daño en vista abierta y de detalle](https://peritolab.es/img/reportaje-fotografico-pericial.svg)
 
 Separar, elegir, ordenar y explicar: así queda cada página del reportaje.
+
+**En esta guía**
+
+- [Hacer las fotos no es hacer el reportaje](https://peritolab.es/guia-reportaje-fotografico-pericial.html#hacer-las-fotos-no-es-hacer)
+- [1. Separa las fotos de cada vehículo](https://peritolab.es/guia-reportaje-fotografico-pericial.html#separa-las-fotos-de-cada-vehiculo)
+- [2. Elige las fotos que entran](https://peritolab.es/guia-reportaje-fotografico-pericial.html#elige-las-fotos-que-entran)
+- [3. Ordénalas como se lee el informe](https://peritolab.es/guia-reportaje-fotografico-pericial.html#ordenalas-como-se-lee-el-informe)
+- [4. Escribe un pie útil debajo de cada foto](https://peritolab.es/guia-reportaje-fotografico-pericial.html#escribe-un-pie-util-debajo-de)
+- [5. Cuida la maquetación](https://peritolab.es/guia-reportaje-fotografico-pericial.html#cuida-la-maquetacion)
+- [6. Guarda el reportaje en PDF](https://peritolab.es/guia-reportaje-fotografico-pericial.html#guarda-el-reportaje-en-pdf)
+- [Lo que más se repite en los reportajes que se discuten](https://peritolab.es/guia-reportaje-fotografico-pericial.html#lo-que-mas-se-repite-en)
+- [O que lo haga un programa](https://peritolab.es/guia-reportaje-fotografico-pericial.html#o-que-lo-haga-un-programa)
 
 ## Hacer las fotos no es hacer el reportaje
 
@@ -35,7 +51,10 @@ No metas todas. Cada foto del reportaje tiene que aportar algo que no aporte otr
 
 El orden que mejor funciona es el mismo en que se hace la inspección, de lo general a lo particular:
 
-1. **Identificación**: la matrícula montada en el vehículo, el número de bastidor, la placa del fabricante, el cuentakilómetros si importa. 2. **Generales**: las cuatro diagonales y la zona dañada en su contexto. 3. **Detalle**: cada daño, agrupado por zona (frontal, lateral derecho, trasera…) y en el mismo orden en que aparece en la valoración. 4. **Reparación**, si el encargo la incluye: seguimiento y posreparación.
+1. **Identificación**: la matrícula montada en el vehículo, el número de bastidor, la placa del fabricante, el cuentakilómetros si importa.
+2. **Generales**: las cuatro diagonales y la zona dañada en su contexto.
+3. **Detalle**: cada daño, agrupado por zona (frontal, lateral derecho, trasera…) y en el mismo orden en que aparece en la valoración.
+4. **Reparación**, si el encargo la incluye: seguimiento y posreparación.
 
 Así quien lee el informe puede ir de la valoración a la foto que la justifica sin perderse. Numera las fotos (1, 2, 3…) y cita ese número en el texto del informe cuando hables de un daño: «ver foto 7».
 

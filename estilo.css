@@ -130,6 +130,7 @@ a.card:hover { border-color: #D3D2CC; box-shadow: var(--sombra); color: var(--te
 .chip-a { background: var(--acento-claro); color: var(--acento-2); }
 .chip-ok { background: var(--ok-claro); color: var(--ok); }
 .chip-rev { background: var(--aviso-claro); color: var(--aviso); }
+.chip-mal { background: #FDECEC; color: #A32F2A; }
 
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; counter-reset: paso; }
 .steps.cuatro { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
@@ -374,6 +375,10 @@ a.pill:hover { color: var(--texto); border-color: #D3D2CC; }
 .legal ul, .legal ol { padding-left: 22px; }
 .legal li { margin-bottom: 6px; }
 .legal blockquote { margin: 0 0 16px; padding: 14px 18px; border-left: 3px solid var(--acento); background: #fff; border-radius: 0 10px 10px 0; color: var(--suave); box-shadow: inset 0 0 0 1px var(--borde-2); }
+.legal ol { padding-left: 26px; }
+.legal ol li { margin-bottom: 10px; padding-left: 4px; }
+.legal ol li::marker { font-weight: 600; color: var(--acento); }
+.legal code { font-family: var(--mono); font-weight: 400; font-size: .84em; background: var(--hueco); border-radius: 6px; padding: 3px 7px; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .legal mark { background: #FFF3BF; color: inherit; padding: 0 3px; border-radius: 3px; }
 .tabla { overflow-x: auto; margin: 0 0 20px; border: 1px solid var(--borde); border-radius: 12px; }
 .tabla table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.5; }
@@ -403,7 +408,8 @@ a.pill:hover { color: var(--texto); border-color: #D3D2CC; }
 .guia-cta .guia-cta-nota { font-size: 14px; color: var(--tenue); }
 .guia-cta .guia-cta-mas { font-size: 15px; padding-top: 12px; border-top: 1px solid var(--borde-2); }
 .guias { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-.guias li { margin: 0; }
+.legal .guias { padding: 0; }
+.guias li, .legal .guias li { margin: 0; }
 .guia-fila { display: flex; gap: 18px; align-items: center; padding: 14px; border: 1px solid var(--borde); border-radius: 16px; color: var(--texto); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
 .guia-fila:hover { border-color: #D3D2CC; box-shadow: var(--sombra); color: var(--texto); }
 .guia-fila > span { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
@@ -480,3 +486,47 @@ details.card p { margin-top: 12px; font-size: 15px; color: var(--suave); }
 .guia-fecha { font-size: 14px; color: var(--tenue); margin: -4px 0 22px; }
 .guias-mas { font-size: 15px; color: var(--suave); text-align: center; margin-top: 14px; line-height: 1.7; }
 .guias-mas a { color: var(--suave); }
+
+/* Dentro de una guía: el índice plegado. */
+.guia-indice { margin: 0 0 32px; border: 1px solid var(--borde); border-radius: 14px; font-size: 15.5px; line-height: 1.5; }
+.guia-indice summary { cursor: pointer; padding: 14px 18px; font-weight: 600; color: var(--texto); }
+.guia-indice ul { margin: 0; padding: 0 18px 14px; list-style: none; }
+.guia-indice li { margin: 0; }
+.guia-indice a { display: block; padding: 5px 0; text-decoration: none; }
+.guia-indice a:hover { text-decoration: underline; }
+.legal h2[id], .herr[id] { scroll-margin-top: 90px; }
+.guia-fecha a { color: inherit; }
+
+/* ---------- Herramientas que funcionan en la guía (web_herramientas.py y herramientas.js) ---------- */
+.herr { margin: 32px 0 40px; display: flex; flex-direction: column; gap: 16px; border-color: #D9D5FA; box-shadow: var(--sombra); }
+.legal .herr h2 { margin: 0; font-size: 23px; }
+.legal .herr p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--suave); }
+.herr-opciones { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: flex-end; }
+.herr-opciones label { display: flex; flex-direction: column; gap: 6px; flex: 1 1 200px; font-size: 14.5px; font-weight: 500; line-height: 1.4; }
+.herr-opciones .casilla { flex-direction: row; align-items: center; gap: 10px; min-height: 46px; font-weight: 400; cursor: pointer; }
+.herr-opciones .casilla input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--acento); }
+.herr-zona { position: relative; display: flex; align-items: center; justify-content: center; min-height: 116px; padding: 20px; border: 1.5px dashed #B9B4F0; border-radius: 14px; text-align: center; font-size: 16px; line-height: 1.5; color: var(--suave); cursor: pointer; transition: background .15s, border-color .15s; }
+.herr-zona:hover, .herr-zona.encima { border-color: var(--acento); background: var(--acento-claro); }
+.herr-zona:focus-within { outline: 2px solid var(--acento); outline-offset: 3px; }
+.herr-zona input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.herr-zona b { color: var(--acento); }
+.legal .herr .herr-nota { font-size: 14px; line-height: 1.55; color: var(--tenue); }
+.legal .herr .herr-nota.bien { color: var(--ok); font-weight: 500; }
+.legal .herr .herr-nota.mal { color: #A32F2A; font-weight: 500; }
+.legal .herr .herr-nota.aviso { background: var(--aviso-claro); color: var(--aviso); border-radius: 10px; padding: 11px 14px; }
+.legal .herr .herr-estado { font-weight: 600; color: var(--texto); }
+.herr-estado:empty, .herr-salida:empty, .herr-nota:empty { display: none; }
+.herr-salida { display: flex; flex-direction: column; gap: 16px; }
+.herr-tabla { max-height: 440px; overflow: auto; margin: 0; }
+.herr-tabla td:first-child { overflow-wrap: anywhere; }
+.herr-huella { display: inline-block; font-size: 12.5px !important; line-height: 1.5; }
+.herr-acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+.herr-campo { display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; }
+.herr-campo label { font-weight: 500; }
+.herr-campo input { font-family: var(--mono); font-size: 14px; }
+.herr-tarjetas.dos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin-bottom: 8px; }
+.herr-tarjetas .card { padding: 22px; gap: 8px; line-height: 1.55; }
+.herr-tarjetas .card h3 { margin: 0; font-size: 18px; }
+.herr-tarjetas .card p { margin: 0; font-size: 15px; }
+.herr-tarjetas .card .mas { font-size: 15px; }
+@media (max-width: 640px) { .herr { padding: 20px; } .herr-acciones .btn { width: 100%; } .herr-tabla { max-height: none; } }

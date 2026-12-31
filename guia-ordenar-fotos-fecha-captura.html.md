@@ -1,10 +1,28 @@
-# Cómo ordenar las fotos por fecha de captura en Windows
+# Ordenar fotos por fecha de captura en Windows · PeritoLab
 
 > Por qué las fotos del peritaje salen desordenadas por nombre y cómo ordenarlas en Windows por la fecha en que se hicieron, sin instalar nada.
 
-Publicado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Cómo ordenar las fotos por fecha de captura en Windows
+
+Publicado el 9 de noviembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 Al abrir la carpeta de la jornada, las fotos casi nunca aparecen en el orden en que las hiciste. El nombre del archivo no es de fiar: el móvil reinicia la numeración, cada teléfono usa su propio formato, las que llegan por WhatsApp se llaman de otra manera y, si trabajáis dos peritos, sus fotos se intercalan sin ningún sentido. Para un peritaje, el orden que importa es el de captura: el momento exacto en que se hizo cada foto. Esta guía explica qué fecha guarda cada foto, cómo ordenarlas por ella en el Explorador de Windows sin instalar nada y en qué casos esa fecha no sirve.
+
+![Seis fotos de dos coches: ordenadas por nombre, las primeras del coche azul acaban al final de la lista; ordenadas por fecha de captura, las de cada coche quedan seguidas](https://peritolab.es/img/ordenar-fotos-fecha-captura.svg)
+
+Las mismas seis fotos, ordenadas por nombre y por la hora en que se hicieron.
+
+**En esta guía**
+
+- [Por qué el nombre no sirve para ordenar](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#por-que-el-nombre-no-sirve)
+- [Las tres fechas de una foto](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#las-tres-fechas-de-una-foto)
+- [Cómo ordenarlas en el Explorador de Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#como-ordenarlas-en-el-explorador-de)
+- [Cuándo la fecha de captura no sirve](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#cuando-la-fecha-de-captura-no)
+- [Ordenar no es separar](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#ordenar-no-es-separar)
+- [Que lo haga un programa](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#que-lo-haga-un-programa)
+- [En resumen](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html#en-resumen)
 
 ## Por qué el nombre no sirve para ordenar
 
@@ -30,7 +48,9 @@ Por eso ordenar por «Fecha» a secas puede engañar: según la vista, Windows u
 
 No hace falta instalar nada:
 
-1. Abre la carpeta y, en el menú **Vista** (en Windows 11, **Ver**), elige **Detalles**. Las fotos aparecen en una lista con columnas. 2. Haz clic derecho sobre los títulos de las columnas (Nombre, Fecha, Tipo…) y marca **Fecha de captura**. Si no aparece en la lista corta, pulsa **Más…** y búscala ahí. 3. Haz clic en el título **Fecha de captura**. Las fotos se ordenan de la más antigua a la más reciente; otro clic invierte el orden.
+1. Abre la carpeta y, en el menú **Vista** (en Windows 11, **Ver**), elige **Detalles**. Las fotos aparecen en una lista con columnas.
+2. Haz clic derecho sobre los títulos de las columnas (Nombre, Fecha, Tipo…) y marca **Fecha de captura**. Si no aparece en la lista corta, pulsa **Más…** y búscala ahí.
+3. Haz clic en el título **Fecha de captura**. Las fotos se ordenan de la más antigua a la más reciente; otro clic invierte el orden.
 
 Si las fotos están repartidas en varias subcarpetas, hay que repetirlo en cada una. Y si quieres ver de un vistazo las de cada vehículo, la vista de **Iconos grandes** respeta el mismo orden.
 

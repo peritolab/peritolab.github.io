@@ -1,8 +1,12 @@
-# Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año
+# Caso real: GPFIAL y sus fotos de peritaje · PeritoLab
 
 > Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.
 
-Publicado el 24 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año
+
+Publicado el 24 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 GPFIAL S.L.P. es un gabinete pericial de Canarias que hace peritaciones de automóvil para aseguradoras y flotas. Cada jornada vuelve con cientos de fotos de muchos vehículos, de varios peritos y de varios móviles. PeritoLab Matrículas nació ahí: es la herramienta que el propio gabinete necesitaba para dejar de separar fotos a mano. Este es su caso, con sus números reales.
 
@@ -40,7 +44,10 @@ PeritoLab Matrículas separa la jornada por vehículo leyendo la matrícula de c
 
 ## Cómo trabajan ahora
 
-1. **Vuelcan la jornada**: la tarjeta de la cámara o la carpeta del móvil. 2. **Revisan lo dudoso**: la aplicación enseña cada vehículo con su matrícula y avisa de lo que conviene mirar. 3. **Organizan**: una carpeta por matrícula, con las fotos renombradas («2821MPF (1)», «(2)»…) y los originales intactos. 4. **Preparan el expediente**: el reportaje fotográfico en PDF de cada vehículo, con su logotipo y los datos del siniestro, y las fotos listas para subir a la plataforma de la aseguradora con el número de siniestro y el peso que pide.
+1. **Vuelcan la jornada**: la tarjeta de la cámara o la carpeta del móvil.
+2. **Revisan lo dudoso**: la aplicación enseña cada vehículo con su matrícula y avisa de lo que conviene mirar.
+3. **Organizan**: una carpeta por matrícula, con las fotos renombradas («2821MPF (1)», «(2)»…) y los originales intactos.
+4. **Preparan el expediente**: el reportaje fotográfico en PDF de cada vehículo, con su logotipo y los datos del siniestro, y las fotos listas para subir a la plataforma de la aseguradora con el número de siniestro y el peso que pide.
 
 Varios peritos trabajan cada uno en su ordenador y la cuenta del gabinete ve el trabajo de todos.
 
@@ -67,7 +74,7 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 - [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 - [**Programa para las fotos del peritaje: qué mirar antes de elegirlo** Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html)
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

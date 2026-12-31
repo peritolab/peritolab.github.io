@@ -10,6 +10,8 @@ Arrastra la carpeta del siniestro y en segundos el reportaje ocupa hasta un 80 %
 
 Windows 10 y 11 · gratuito y sin anuncios · procesado local
 
+¿Solo unas pocas fotos? [Redúcelas aquí, sin instalar nada →](https://peritolab.es/guia-reducir-tamano-fotos.html#reducir-fotos)
+
 PeritoLab Compresor: 612 fotos de 1,6 GB que pasan a ocupar 384 MB, un 76 % menos, sin tocar los originales
 
 [Vídeo: PeritoLab Compresor en 17 segundos](https://peritolab.es/video/compresor.mp4)

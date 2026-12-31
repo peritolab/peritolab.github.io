@@ -1,8 +1,12 @@
-# Programa para las fotos del peritaje: qué mirar antes de elegirlo
+# Elegir programa para las fotos del peritaje · PeritoLab
 
 > Cuánto tiempo te cuesta separar las fotos a mano y qué comprobar en un programa para el peritaje: fotos en local, revisión de dudas, originales y PDF.
 
-Publicado el 12 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Programa para las fotos del peritaje: qué mirar antes de elegirlo
+
+Publicado el 12 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 Si cada día vuelves con decenas de vehículos fotografiados, tarde o temprano te planteas si seguir separando las fotos a mano o dejar que lo haga un programa. La respuesta depende de dos cosas: cuánto tiempo te cuesta hoy y si el programa encaja con tu forma de trabajar sin crear problemas nuevos. Esta guía te ayuda a hacer esa cuenta y repasa lo que conviene comprobar antes de decidir. Si buscas una visión general (valoración, gestión, informe…), empieza por [los tipos de programas para peritos de automóvil](https://peritolab.es/guia-programas-peritos-automovil.html).
 
@@ -116,7 +120,7 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 - [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 - [**Caso real: cómo GPFIAL organiza miles de fotos de peritaje al año** Cómo un gabinete pericial de Canarias organiza miles de fotos al año: 56.963 fotos reales de 1.866 vehículos, más del 99 %, solas en su carpeta.](https://peritolab.es/guia-caso-gpfial.html)
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 
 [← Todas las guías](https://peritolab.es/guias.html)
 

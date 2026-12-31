@@ -1,10 +1,37 @@
+# Juntar fotos en un PDF en Windows sin subirlas · PeritoLab
+
+> Junta aquí tus fotos en un PDF, una por página, sin instalar nada ni subirlas a ninguna web. Y cómo hacerlo con Windows y con muchas carpetas a la vez.
+
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
 # Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web
 
-> Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.
+Publicado el 9 de noviembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
-Publicado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+Hay muchas situaciones en las que te piden las fotos en un solo archivo y no sueltas: una aseguradora que solo admite un adjunto por expediente, un taller que quiere imprimir el reportaje, un abogado que prefiere un documento que se abra en cualquier sitio. La respuesta habitual es un PDF con una foto por página. Puedes hacerlo aquí mismo, sin instalar nada y sin subir las fotos del siniestro a una web de conversión. Más abajo tienes cómo hacerlo con lo que ya trae Windows, qué fallos conviene evitar y cómo hacerlo con muchas carpetas a la vez.
 
-Hay muchas situaciones en las que te piden las fotos en un solo archivo y no sueltas: una aseguradora que solo admite un adjunto por expediente, un taller que quiere imprimir el reportaje, un abogado que prefiere un documento que se abra en cualquier sitio. La respuesta habitual es un PDF con una foto por página. Esta guía explica cómo hacerlo en Windows con lo que ya trae el sistema, qué fallos conviene evitar y cómo hacerlo con muchas carpetas a la vez, sin subir las fotos del siniestro a una web de conversión.
+## Junta aquí tus fotos en un PDF
+
+Elige las fotos y descarga un PDF con una por página, en A4 vertical u horizontal según la foto. Las JPG entran tal cual, sin perder calidad, y el PDF no guarda la ubicación de ninguna.
+
+Orden Poner el nombre debajo de cada foto
+
+**Elige tus fotos** o arrástralas aquí
+
+Las fotos no se suben a ningún sitio: se leen en tu propio ordenador o móvil. Compruébalo desconectando internet: sigue funcionando.
+
+![Seis fotos sueltas de un siniestro y el PDF que las junta, con una foto por página, en vertical u horizontal según la foto](https://peritolab.es/img/juntar-fotos-pdf.svg)
+
+Una foto por página, en vertical u horizontal según se hizo.
+
+**En esta guía**
+
+- [Por qué un PDF y no las fotos sueltas](https://peritolab.es/guia-juntar-fotos-pdf.html#por-que-un-pdf-y-no)
+- [Lo que ofrece Windows: imprimir en PDF](https://peritolab.es/guia-juntar-fotos-pdf.html#lo-que-ofrece-windows-imprimir-en)
+- [Lo que no conviene hacer](https://peritolab.es/guia-juntar-fotos-pdf.html#lo-que-no-conviene-hacer)
+- [Antes de crear el PDF, revisa estas tres cosas](https://peritolab.es/guia-juntar-fotos-pdf.html#antes-de-crear-el-pdf-revisa)
+- [Hacerlo con muchas carpetas a la vez](https://peritolab.es/guia-juntar-fotos-pdf.html#hacerlo-con-muchas-carpetas-a-la)
+- [En resumen](https://peritolab.es/guia-juntar-fotos-pdf.html#en-resumen)
 
 ## Por qué un PDF y no las fotos sueltas
 
@@ -18,7 +45,12 @@ A cambio, conviene recordar que un PDF de fotos no sustituye a los originales: g
 
 Windows 10 y 11 traen una impresora virtual, **Microsoft Print to PDF**, que en lugar de imprimir en papel crea un archivo PDF. Con ella puedes juntar fotos así:
 
-1. Abre la carpeta en el Explorador y ordénala como quieras que salgan las fotos (por nombre, por ejemplo). 2. Selecciona las fotos: Ctrl+E para todas, o Ctrl y clic para elegirlas. 3. Clic derecho e **Imprimir**. En Windows 11, si no aparece, está dentro de **Mostrar más opciones**. 4. En la ventana que se abre, elige la impresora **Microsoft Print to PDF**, el tamaño de papel **A4** y, a la derecha, el diseño **Foto de página completa** (una foto por página). 5. **Desmarca «Ajustar imagen al marco»**: si se queda marcada, Windows recorta los bordes de las fotos para llenar la página, y en una foto de peritaje el borde puede ser justo donde está el daño o la matrícula. 6. Pulsa **Imprimir**, elige dónde guardar el PDF y ponle nombre.
+1. Abre la carpeta en el Explorador y ordénala como quieras que salgan las fotos (por nombre, por ejemplo).
+2. Selecciona las fotos: Ctrl+E para todas, o Ctrl y clic para elegirlas.
+3. Clic derecho e **Imprimir**. En Windows 11, si no aparece, está dentro de **Mostrar más opciones**.
+4. En la ventana que se abre, elige la impresora **Microsoft Print to PDF**, el tamaño de papel **A4** y, a la derecha, el diseño **Foto de página completa** (una foto por página).
+5. **Desmarca «Ajustar imagen al marco»**: si se queda marcada, Windows recorta los bordes de las fotos para llenar la página, y en una foto de peritaje el borde puede ser justo donde está el daño o la matrícula.
+6. Pulsa **Imprimir**, elige dónde guardar el PDF y ponle nombre.
 
 Funciona y no hace falta instalar nada, pero tiene sus límites:
 
@@ -31,13 +63,15 @@ PeritoLab Conversor hace un PDF por carpeta, con una foto por página y cada pá
 
 ## Lo que no conviene hacer
 
-- **Subir las fotos a una web de «JPG a PDF».** Son cómodas, pero las fotos de un siniestro pueden enseñar matrículas, caras, el interior de una vivienda o la ubicación exacta de donde se hicieron. Una vez subidas, no sabes dónde se quedan.
+- **Subir las fotos a una web de «JPG a PDF».** Casi todas las envían a su servidor (la herramienta de arriba no: hace el PDF en tu navegador). Son cómodas, pero las fotos de un siniestro pueden enseñar matrículas, caras, el interior de una vivienda o la ubicación exacta de donde se hicieron. Una vez subidas, no sabes dónde se quedan.
 - **Pegar las fotos una a una en un documento de Word.** Sirve para tres fotos; con cuarenta es lento, y es fácil que alguna quede girada, deformada o fuera de orden.
 - **Hacer capturas de pantalla** de las fotos para juntarlas: pierden resolución y cualquier dato de cuándo se hicieron.
 
 ## Antes de crear el PDF, revisa estas tres cosas
 
-1. **Que solo estén las fotos de ese expediente.** Si en la carpeta se ha colado una foto de otro vehículo, acabará en el PDF. Si las fotos de una jornada están mezcladas, sepáralas primero (en la guía para [organizar las fotos de un peritaje](https://peritolab.es/guia-organizar-fotos-peritaje.html) tienes cómo). 2. **Que el nombre de las fotos marque el orden.** Casi todos los métodos ordenan por nombre. «Siniestro 4417 (1)», «(2)», «(3)»… es más seguro que los nombres del móvil. 3. **Que el PDF no pese demasiado.** Un PDF con cuarenta fotos a resolución completa puede pasar del límite de un correo o de la plataforma. Si es el caso, reduce antes el peso de las fotos (te lo explicamos en la guía para [reducir el peso de las fotos para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html)).
+1. **Que solo estén las fotos de ese expediente.** Si en la carpeta se ha colado una foto de otro vehículo, acabará en el PDF. Si las fotos de una jornada están mezcladas, sepáralas primero (en la guía para [organizar las fotos de un peritaje](https://peritolab.es/guia-organizar-fotos-peritaje.html) tienes cómo).
+2. **Que el nombre de las fotos marque el orden.** Casi todos los métodos ordenan por nombre. «Siniestro 4417 (1)», «(2)», «(3)»… es más seguro que los nombres del móvil.
+3. **Que el PDF no pese demasiado.** Un PDF con cuarenta fotos a resolución completa puede pasar del límite de un correo o de la plataforma. Si es el caso, reduce antes el peso de las fotos (te lo explicamos en la guía para [reducir el peso de las fotos para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html)).
 
 ## Hacerlo con muchas carpetas a la vez
 

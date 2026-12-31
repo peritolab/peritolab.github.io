@@ -1,14 +1,29 @@
-# Qué fotos hacer en un peritaje de automóvil: la lista completa
+# Qué fotos hacer en un peritaje de automóvil · PeritoLab
 
 > Lista de las fotos de un peritaje de automóvil: identificación, generales y de detalle, cómo fotografiar los daños para que se vean y qué conservar.
 
-Publicado el 11 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Qué fotos hacer en un peritaje de automóvil: la lista completa
+
+Publicado el 11 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 Un buen reportaje fotográfico tiene tres bloques que no pueden faltar: las fotos que identifican el vehículo, las generales que sitúan los daños y las de detalle que los miden. Sin cualquiera de ellos, la valoración por fotografía no tiene garantías. Esta guía repasa qué hacer en cada bloque, en qué orden y cómo conseguir que el daño se vea de verdad en la foto.
 
 ![Las fotos de un peritaje de automóvil en tres bloques: identificación (matrícula y cuentakilómetros), generales (frente y lateral) y de detalle (el daño y el interior), con la lista de comprobación](https://peritolab.es/img/fotos-peritaje-automovil.svg)
 
 Identificación, generales y detalle: los tres bloques del reportaje fotográfico.
+
+**En esta guía**
+
+- [Los tipos de foto de un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html#los-tipos-de-foto-de-un)
+- [1. Fotos administrativas: demostrar que es ese vehículo](https://peritolab.es/guia-fotos-peritaje-automovil.html#fotos-administrativas-demostrar-que-es-ese)
+- [2. Fotos generales: situar los daños](https://peritolab.es/guia-fotos-peritaje-automovil.html#fotos-generales-situar-los-danos)
+- [3. Fotos de detalle: medir el daño](https://peritolab.es/guia-fotos-peritaje-automovil.html#fotos-de-detalle-medir-el-dano)
+- [Cómo conseguir que el daño se vea en la foto](https://peritolab.es/guia-fotos-peritaje-automovil.html#como-conseguir-que-el-dano-se)
+- [Fotos de la reparación](https://peritolab.es/guia-fotos-peritaje-automovil.html#fotos-de-la-reparacion)
+- [La calidad y el peso de las fotos](https://peritolab.es/guia-fotos-peritaje-automovil.html#la-calidad-y-el-peso-de)
+- [Del móvil al expediente](https://peritolab.es/guia-fotos-peritaje-automovil.html#del-movil-al-expediente)
 
 ## Los tipos de foto de un peritaje
 
@@ -104,7 +119,7 @@ Para Windows 10 y 11 · 30 días gratis, sin tarjeta
 
 ## Sigue leyendo
 
-- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+- [**Cadena de custodia de las fotos del peritaje: la huella SHA-256** Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 - [**Cómo ordenar las fotos por fecha de captura en Windows** Por qué las fotos del peritaje salen desordenadas por nombre y cómo ordenarlas en Windows por la fecha en que se hicieron, sin instalar nada.](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html)
 - [**Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso** Cómo montar el reportaje fotográfico de un informe pericial: qué fotos elegir, en qué orden ponerlas, qué escribir en cada pie y cómo dejarlo en PDF.](https://peritolab.es/guia-reportaje-fotografico-pericial.html)
 

@@ -1,14 +1,28 @@
+# Organizar las fotos de un peritaje por vehículo · PeritoLab
+
+> Cómo separar las fotos de un peritaje en una carpeta por vehículo: a mano paso a paso, cómo llamar a cada carpeta y los casos que más se equivocan.
+
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
 # Cómo organizar las fotos de un peritaje por vehículo
 
-> Cómo separar las fotos de un peritaje en una carpeta por vehículo: método manual, consejos para no equivocarse y cómo hacerlo automático con la matrícula.
+Publicado el 9 de octubre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
-Publicado el 9 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
-
-Un perito de automóvil puede volver de una campa o de una ronda de talleres con cientos de fotos en el móvil: decenas de vehículos, todos mezclados y con nombres como IMG_4581.HEIC. Antes de redactar nada hay que separarlas, una carpeta por vehículo, y es uno de los trabajos más pesados del día. Esta guía explica cómo hacerlo bien, a mano o de forma automática.
+Un perito de automóvil puede volver de una campa o de una ronda de talleres con cientos de fotos en el móvil: decenas de vehículos, todos mezclados y con nombres como IMG_4581.HEIC. Antes de redactar nada hay que separarlas, una carpeta por vehículo, y es uno de los trabajos más pesados del día. Esta guía explica cómo hacerlo bien a mano, cómo llamar a las carpetas, qué hacer con los casos que siempre dan problemas y cómo hacerlo de forma automática.
 
 ![Fotos de peritaje de varios vehículos mezcladas que pasan a una carpeta por matrícula (2821MPF, 4784MNG, 3390KZB) y al informe fotográfico en PDF de cada vehículo](https://peritolab.es/img/guia-reportaje.svg)
 
 De la jornada mezclada a una carpeta por vehículo y su reportaje en PDF.
+
+**En esta guía**
+
+- [Por qué conviene una carpeta por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html#por-que-conviene-una-carpeta-por)
+- [Cuántas fotos hay que separar](https://peritolab.es/guia-organizar-fotos-peritaje.html#cuantas-fotos-hay-que-separar)
+- [El método manual, paso a paso](https://peritolab.es/guia-organizar-fotos-peritaje.html#el-metodo-manual-paso-a-paso)
+- [Cómo llamar a cada carpeta](https://peritolab.es/guia-organizar-fotos-peritaje.html#como-llamar-a-cada-carpeta)
+- [Los casos que más se equivocan](https://peritolab.es/guia-organizar-fotos-peritaje.html#los-casos-que-mas-se-equivocan)
+- [Consejos para no equivocarte](https://peritolab.es/guia-organizar-fotos-peritaje.html#consejos-para-no-equivocarte)
+- [La forma automática](https://peritolab.es/guia-organizar-fotos-peritaje.html#la-forma-automatica)
 
 ## Por qué conviene una carpeta por vehículo
 
@@ -16,16 +30,40 @@ De la jornada mezclada a una carpeta por vehículo y su reportaje en PDF.
 - **Se encuentra todo después.** Si la carpeta lleva la matrícula en el nombre, buscar un vehículo meses después es inmediato.
 - **Se envía más rápido.** La aseguradora o la plataforma de peritación recibe solo lo de ese siniestro.
 
-## El método manual (y por qué cuesta tanto)
+## Cuántas fotos hay que separar
 
-- **Copia las fotos.** Del móvil o de la tarjeta a una carpeta de trabajo, sin borrar los originales.
-- **Ordénalas por fecha de captura**, no por nombre: así las de cada vehículo quedan seguidas ([cómo ordenarlas por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html)).
-- **Sepáralas.** Recórrelas una a una. Cuando aparece una matrícula nueva, crea una carpeta con ese nombre (por ejemplo 1234ABC) y mueve allí sus fotos.
-- **Las que no tienen matrícula.** Las fotos sin matrícula visible (interiores, daños de cerca) van con el vehículo que las rodea en el tiempo.
+Unas 30 por coche. Es lo que sale del archivo de GPFIAL, un gabinete pericial de Canarias: 56.963 fotos de 1.866 vehículos en dos años. Una de sus jornadas fueron 1.456 fotos de 45 coches; a unos 4 segundos por foto, separarlas a mano es más de hora y media, antes de empezar el primer informe. En el [caso de GPFIAL](https://peritolab.es/guia-caso-gpfial.html) están las cifras completas.
 
-Mirar cada foto, reconocer el vehículo y arrastrarla lleva unos 4 segundos. Con 150 fotos al día son más de 3 horas al mes, y es fácil equivocarse cuando hay dos coches de flota iguales o fotos de un vehículo vecino.
+## El método manual, paso a paso
+
+1. **Copia las fotos.** Del móvil o de la tarjeta a una carpeta de trabajo, sin borrar los originales.
+2. **Ordénalas por fecha de captura**, no por nombre: así las de cada vehículo quedan seguidas ([cómo ordenarlas por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html)).
+3. **Sepáralas.** Recórrelas una a una. Cuando aparece una matrícula nueva, crea una carpeta con ese nombre (por ejemplo 1234ABC) y mueve allí sus fotos.
+4. **Coloca las que no tienen matrícula.** Las fotos sin matrícula visible (interiores, daños de cerca) van con el vehículo que las rodea en el tiempo.
+
+Con 150 fotos al día son más de 3 horas al mes, y lo que cansa no es arrastrar: es reconocer cada coche.
+
+## Cómo llamar a cada carpeta
+
+- **La matrícula, siempre escrita igual**: «1234ABC», sin espacios ni guiones. Si unas veces pones «1234 ABC» y otras «1234-ABC», el buscador de Windows no las encuentra juntas.
+- **Si el mismo coche vuelve**, añade la fecha: «1234ABC 2026-10-14». Con el año delante, las carpetas se ordenan solas.
+- **Dentro, las fotos numeradas**: «1234ABC (1).jpg», «1234ABC (2).jpg»… Así ninguna se queda sin dueño si alguien la saca de su carpeta.
+- **Por encima, una carpeta por día o por compañía**, según cómo busques después. Elige una de las dos y no las mezcles.
 
 Esto es lo que hace PeritoLab Matrículas: lee la matrícula de cada foto y separa la jornada por vehículo, sin que tengas que mirarlas una a una. [Ver cómo funciona →](https://peritolab.es/matriculas.html)
+
+## Los casos que más se equivocan
+
+Son los que más se repiten al separar las fotos reales con las que probamos nuestro programa:
+
+| Lo que pasa | Qué hacer |
+|---|---|
+| Dos coches de flota iguales, uno detrás del otro | Busca la foto de la matrícula de cada uno y corta justo ahí. El color y el modelo no sirven |
+| Un coche vecino sale en la foto, con su matrícula a la vista | Manda el coche en primer plano, no la matrícula que se lee |
+| Un daño de cerca, sin nada que diga de qué coche es | Va con las fotos de justo antes y justo después, nunca por parecido |
+| Vuelves a un coche que ya habías fotografiado | Se nota en la hora: hay un salto. Júntalas en su carpeta de siempre |
+| Dos peritos el mismo día | Separa primero por móvil y después por vehículo; si no, sus fotos se intercalan |
+| La matrícula no se lee (sucia, de noche, tapada) | Búscala en otra foto del mismo coche o en la documentación, y no la escribas de memoria |
 
 ## Consejos para no equivocarte
 

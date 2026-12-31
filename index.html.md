@@ -1,10 +1,10 @@
 # Las fotos de cada vehículo, en su carpeta. Solas.
 
-> Software para peritos y gabinetes periciales: clasifica el reportaje fotográfico por matrícula y prepara las fotos para la plataforma de la aseguradora.
+> Programa para peritos de automóvil: separa las fotos de la jornada por matrícula, crea el reportaje en PDF y las prepara para la aseguradora. 30 días gratis.
 
 Software para peritos y gabinetes · hecho en España
 
-PeritoLab lee la matrícula de cada foto, separa la jornada por coche y prepara el reportaje en PDF. Todo en tu ordenador: ninguna foto sale de él.
+PeritoLab es un programa para peritos de automóvil: lee la matrícula de cada foto, separa la jornada por coche y prepara el reportaje en PDF. Todo en tu ordenador: ninguna foto sale de él.
 
 [Probar 30 días gratis](https://peritolab.es/descarga.html?app=matriculas) [Ver cómo funciona](https://peritolab.es/#como)
 
@@ -85,6 +85,36 @@ Gratis
 De HEIC a JPG, PNG, WebP o TIFF, o un PDF por carpeta, sin subir las fotos a internet. Conserva la fecha de cada foto.
 
 [Descargar gratis](https://peritolab.es/descarga.html?app=conversor) [Saber más](https://peritolab.es/conversor.html)
+
+Sin instalar nada
+
+## Cuatro tareas que puedes hacer aquí mismo
+
+Funcionan en el navegador, con las fotos de un expediente y sin subirlas a ningún sitio. Para la jornada entera están los programas.
+
+### Ver y quitar la ubicación de una foto
+
+Mira qué fotos guardan dónde se hicieron y descarga una copia sin las coordenadas.
+
+[Usarla aquí →](https://peritolab.es/guia-quitar-gps-fotos.html#comprobar-ubicacion)
+
+### Huella SHA-256 de tus fotos
+
+La lista con el nombre, la fecha y la huella de cada foto, lista para el informe.
+
+[Usarla aquí →](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html#calcular-huella)
+
+### Juntar fotos en un PDF
+
+Una foto por página, en vertical u horizontal, sin perder calidad.
+
+[Usarla aquí →](https://peritolab.es/guia-juntar-fotos-pdf.html#fotos-a-pdf)
+
+### Reducir el peso de las fotos
+
+Con un tamaño y un peso máximo por foto, sin GPS y con su fecha.
+
+[Usarla aquí →](https://peritolab.es/guia-reducir-tamano-fotos.html#reducir-fotos)
 
 Privacidad
 
@@ -195,13 +225,13 @@ Guía
 
 ### Cadena de custodia de las fotos del peritaje: la huella SHA-256
 
-[Qué es la huella SHA-256 de una foto, qué demuestra y qué no, cómo calcularla en Windows sin instalar nada y cómo incluirla en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
+[Calcula aquí la huella SHA-256 de tus fotos sin subirlas: qué demuestra y qué no, qué dice la ley y cómo incluirla paso a paso en el informe pericial.](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html)
 
 Guía
 
 ### Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web
 
-[Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
+[Junta aquí tus fotos en un PDF, una por página, sin instalar nada ni subirlas a ninguna web. Y cómo hacerlo con Windows y con muchas carpetas a la vez.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 
 Más guías: [Cómo ordenar las fotos por fecha de captura en Windows](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html) · [Cómo renombrar muchas fotos a la vez en Windows](https://peritolab.es/guia-renombrar-fotos-lotes.html) · [Cómo quitar la ubicación GPS de las fotos antes de enviarlas](https://peritolab.es/guia-quitar-gps-fotos.html) · [Cómo hacer el reportaje fotográfico de un informe pericial, paso a paso](https://peritolab.es/guia-reportaje-fotografico-pericial.html) · [Programa para las fotos del peritaje: qué mirar antes de elegirlo](https://peritolab.es/guia-elegir-programa-fotos-peritaje.html) · [qué fotos hacer en un peritaje](https://peritolab.es/guia-fotos-peritaje-automovil.html) · [organizar las fotos por vehículo](https://peritolab.es/guia-organizar-fotos-peritaje.html) · [reducir el peso para la aseguradora](https://peritolab.es/guia-reducir-tamano-fotos.html) · [fotos HEIC del iPhone a JPG](https://peritolab.es/guia-fotos-heic-iphone.html)
 

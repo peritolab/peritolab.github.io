@@ -1,10 +1,18 @@
-# Cómo renombrar muchas fotos a la vez en Windows
+# Renombrar muchas fotos a la vez en Windows · PeritoLab
 
 > Cómo cambiar el nombre de muchas fotos a la vez en Windows: con el Explorador, con PowerRename o en un solo paso con el formato, sin desordenarlas.
 
-Publicado el 9 de noviembre de 2026 · por el equipo de PeritoLab
+[Inicio](https://peritolab.es/) [Guías](https://peritolab.es/guias.html)
+
+# Cómo renombrar muchas fotos a la vez en Windows
+
+Publicado el 9 de noviembre de 2026 · actualizado el 31 de diciembre de 2026 · por el [equipo de PeritoLab](https://peritolab.es/about.html)
 
 Un nombre como IMG_4581.HEIC no dice nada del siniestro al que pertenece la foto. Cuando las fotos van a un expediente, a la plataforma de una aseguradora o a un compañero, es mucho más útil que se llamen «Siniestro 2026-0412 (1).jpg», «(2)», «(3)»… Cambiar el nombre de cien fotos una a una es inviable, pero Windows permite hacerlo de golpe. Esta guía explica cómo renombrar fotos por lotes con el Explorador, sin instalar nada, qué hacer cuando necesitas más control y cómo evitar los dos errores típicos: desordenarlas y perder los nombres originales.
+
+![Cinco fotos llamadas IMG_4581 a IMG_4585 que pasan a llamarse «Siniestro 2026-0412 (1)» a «(5)», en el mismo orden](https://peritolab.es/img/renombrar-fotos-lotes.svg)
+
+Un nombre común y un número para todas, en el orden en que las ves.
 
 ## Antes de renombrar: orden y copia
 
@@ -17,7 +25,10 @@ Renombrar en bloque numera las fotos en el orden en que aparecen en la carpeta. 
 
 Windows trae una forma rápida de renombrar muchos archivos con un nombre común:
 
-1. Abre la carpeta (la copia) y ordena las fotos como quieras que queden numeradas. 2. Selecciónalas todas: haz clic en la primera y, con la tecla Mayúsculas pulsada, en la última. 3. Haz clic derecho sobre la primera de la lista y elige **Cambiar nombre** (o pulsa **F2**). Solo se edita el nombre de una de ellas. 4. Escribe el nombre común, por ejemplo «Siniestro 2026-0412», y pulsa **Intro**.
+1. Abre la carpeta (la copia) y ordena las fotos como quieras que queden numeradas.
+2. Selecciónalas todas: haz clic en la primera y, con la tecla Mayúsculas pulsada, en la última.
+3. Haz clic derecho sobre la primera de la lista y elige **Cambiar nombre** (o pulsa **F2**). Solo se edita el nombre de una de ellas.
+4. Escribe el nombre común, por ejemplo «Siniestro 2026-0412», y pulsa **Intro**.
 
 Todas pasan a llamarse «Siniestro 2026-0412 (1).jpg», «Siniestro 2026-0412 (2).jpg» y así sucesivamente, siguiendo el orden de la carpeta. La extensión no cambia. Si el resultado no es el que esperabas, **Ctrl+Z** justo después deshace el cambio.
 
@@ -73,7 +84,7 @@ Para Windows 10 y 11 · gratis
 
 ## Sigue leyendo
 
-- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Cómo juntar varias fotos en un PDF, una por página, en Windows y sin subirlas a ninguna web: Microsoft Print to PDF paso a paso y con muchas carpetas.](https://peritolab.es/guia-juntar-fotos-pdf.html)
+- [**Cómo juntar varias fotos en un PDF en Windows, sin subirlas a ninguna web** Junta aquí tus fotos en un PDF, una por página, sin instalar nada ni subirlas a ninguna web. Y cómo hacerlo con Windows y con muchas carpetas a la vez.](https://peritolab.es/guia-juntar-fotos-pdf.html)
 - [**Fotos HEIC del iPhone en peritaje: qué son y cómo pasarlas a JPG** Qué es el formato HEIC del iPhone, por qué da problemas en peritaje y cómo pasar las fotos a JPG en Windows, gratis y sin subirlas a ninguna web.](https://peritolab.es/guia-fotos-heic-iphone.html)
 - [**Programas para peritos de automóvil: qué tipos hay y cuál necesitas** Qué programas usa un perito de automóvil: valoración de daños, plataforma, gestión, fotos e informe. Para qué sirve cada uno y cómo saber cuál te falta.](https://peritolab.es/guia-programas-peritos-automovil.html)
 

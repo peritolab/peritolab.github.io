@@ -1,6 +1,6 @@
 # Contacto
 
-> Cómo contactar con PeritoLab: correo para dudas, demos de 15 minutos, ayuda con la instalación y planes.
+> Escribe a PeritoLab: dudas antes de probar, una demo de 15 minutos con fotos de ejemplo, ayuda con la instalación y planes para gabinetes.
 
 La forma de hablar con PeritoLab es por correo: [contacto.peritolab@gmail.com](mailto:contacto.peritolab@gmail.com). Contestamos en español, desde España, y sirve para cualquier cosa: dudas antes de probar, ayuda con un programa o una demo.
 
@@ -16,7 +16,7 @@ Si tu pregunta es cómo hacer algo con las fotos (qué fotos hacer en un peritaj
 
 ## Redes
 
-Publicamos novedades y consejos en Instagram: [@peritolab_software](https://www.instagram.com/peritolab_software/).
+Publicamos consejos y vídeos en [YouTube](https://www.youtube.com/@PeritoLab), [Instagram](https://www.instagram.com/peritolab_software/) y [Facebook](https://www.facebook.com/61596313282163/).
 
 ## Datos de la empresa
 

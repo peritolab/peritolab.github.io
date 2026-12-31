@@ -2,7 +2,7 @@
 
 > Qué es el formato HEIC del iPhone, por qué da problemas en peritaje y cómo pasar las fotos a JPG en Windows, gratis y sin subirlas a ninguna web.
 
-Publicado el 9 de octubre de 2026 · actualizado el 30 de diciembre de 2026 · por el equipo de PeritoLab
+Publicado el 9 de octubre de 2026 · actualizado el 31 de diciembre de 2026 · por el equipo de PeritoLab
 
 Si haces las fotos de peritaje con un iPhone, es muy probable que se guarden como HEIC y no como JPG. Es un formato que ocupa menos, pero da problemas al abrirlas en Windows y al subirlas a algunas plataformas de las aseguradoras.
 
@@ -14,22 +14,44 @@ El mismo reportaje, rechazado en HEIC y aceptado en JPG.
 
 HEIC es el formato que el iPhone usa por defecto desde iOS 11. Guarda la misma calidad que un JPG ocupando más o menos la mitad. El problema es que no lo entiende todo el mundo:
 
-- **Windows** no siempre las abre con el visor de fotos: hacen falta las extensiones HEIF y HEVC de la Microsoft Store (la de HEVC es de pago).
+- **Windows** no siempre las abre con el visor de fotos. Las versiones recientes de Windows 11 suelen poder; en otros equipos hacen falta las extensiones HEIF (gratis) y HEVC (de pago) de la Microsoft Store.
 - **Algunas plataformas de peritación y correos de empresa** no las aceptan o no las muestran.
 
 ## Cómo hacer que el iPhone saque JPG desde el principio
 
 En el iPhone: **Ajustes → Cámara → Formatos → Más compatible**. Desde ese momento las fotos nuevas se guardan en JPG. Las que ya tienes siguen en HEIC.
 
-Si pasas las fotos al ordenador con el cable, también puedes ir a **Ajustes → Fotos → Transferir a Mac o PC → Automático**: el iPhone las convierte a JPG al copiarlas.
+Si pasas las fotos al ordenador con el cable, también puedes ir a **Ajustes → Fotos → Transferir a Mac o PC → Automático**: el iPhone las convierte a JPG al copiarlas. Si eliges «Conservar originales», llegan en HEIC. Apple explica estos ajustes en su página sobre [los formatos HEIF y HEVC](https://support.apple.com/es-es/116944).
+
+## Pasar a JPG una o dos fotos con lo que trae Windows
+
+Para una foto suelta no necesitas instalar un programa:
+
+1. Haz clic derecho sobre la foto HEIC y elige **Abrir con → Paint**. 2. Ve a **Archivo → Guardar como → Imagen JPEG**. 3. Guárdala con otro nombre o en otra carpeta y conserva la HEIC original.
+
+Si Paint no la abre o la enseña en blanco, a ese Windows le falta alguna de las extensiones de arriba. También puedes abrirla con la aplicación **Fotos** y buscar la opción de guardar una copia en JPG.
+
+El límite es que va **foto a foto**. Con tres fotos es un momento; con las de un siniestro completo, o las de toda una jornada, es abrir y guardar cada una. Además, conviene comprobar que la copia mantiene la fecha de captura, porque en un peritaje esa fecha importa.
 
 Esto lo hace PeritoLab Conversor, gratis y en tu ordenador: HEIC a JPG (o PNG, WebP, TIFF o PDF) con su fecha y sin subir las fotos a ninguna web. [Ver el Conversor →](https://peritolab.es/conversor.html)
 
-## Cómo pasar a JPG las que ya están en HEIC
+## Pasar a JPG una carpeta entera de fotos HEIC
 
 - **Con [PeritoLab Conversor](https://peritolab.es/conversor.html)** (gratis, Windows): arrastras la carpeta y pasa las HEIC a JPG con la misma resolución y su fecha (o a PNG, o a [un PDF con todas](https://peritolab.es/guia-juntar-fotos-pdf.html)). No hace falta instalar ninguna extensión de Windows ni subir las fotos a ninguna web.
 - **Con [PeritoLab Compresor](https://peritolab.es/compresor.html)** (gratis, Windows): si además la plataforma pone un peso máximo, convierte las HEIC a JPG mientras las comprime.
 - **Con [PeritoLab Matrículas](https://peritolab.es/matriculas.html)**: lee la matrícula también en las fotos HEIC y las organiza por vehículo tal como vienen del iPhone. Al organizarlas puede, además, comprimirlas y pasarlas a JPG.
+
+## Qué comprobar después de convertir
+
+Antes de adjuntar las fotos al expediente, dedica un minuto a esto:
+
+- **Que están todas.** Compara el número de fotos de la carpeta original con el de la convertida.
+- **La fecha de captura.** Clic derecho en una foto → **Propiedades → Detalles → Fecha de captura**. Si aparece vacía, la conversión la ha perdido. La necesitas para [ordenar las fotos por fecha](https://peritolab.es/guia-ordenar-fotos-fecha-captura.html) y para explicar cuándo se hizo cada una.
+- **La orientación.** Abre alguna foto hecha en vertical y mira que no haya quedado tumbada.
+- **El detalle.** Amplía una foto de daños y otra de la matrícula: tienen que verse igual que en la original.
+- **El peso.** Un JPG suele ocupar más que el HEIC del que sale. Si la plataforma pone un máximo, mira cómo [reducir el tamaño de las fotos](https://peritolab.es/guia-reducir-tamano-fotos.html).
+
+Y no borres las HEIC: son las fotos tal como salieron del móvil. Guárdalas aparte por si alguien pide la original; en la guía sobre la [cadena de custodia de las fotos](https://peritolab.es/guia-cadena-custodia-fotos-peritaje.html) explicamos cómo conservarlas.
 
 ## Un aviso sobre las webs de conversión
 

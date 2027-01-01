@@ -356,7 +356,7 @@ a.pill:hover { color: var(--texto); border-color: #D3D2CC; }
 .foot-top .brand { color: var(--texto); }
 .tagline { color: var(--suave); max-width: 260px; }
 .foot-legal { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px 0 32px; border-top: 1px solid var(--borde-2); font-size: 13px; color: var(--tenue); }
-.foot-legal a { color: var(--tenue); text-decoration: none; }
+.foot-legal a { color: var(--tenue); text-decoration: none; display: inline-block; padding: 3px 0; }
 
 /* ---------- Avisos flotantes (descarga en el móvil, cookies) ---------- */
 .toast { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 80; max-width: 460px; margin: 0 auto; background: #fff; border: 1px solid var(--borde); border-radius: 16px; box-shadow: 0 24px 60px rgba(17,17,20,.16); padding: 18px 20px; font-size: 14.5px; color: var(--suave); }
@@ -392,8 +392,8 @@ a.pill:hover { color: var(--texto); border-color: #D3D2CC; }
   .tabla td { display: block; border: 0; padding: 4px 14px; }
   .tabla td::before { content: attr(data-label); display: block; font-size: 12.5px; font-weight: 600; color: var(--tenue); }
 }
-.migas { font-size: 14px; color: var(--tenue); margin-bottom: 18px; }
-.migas a { color: var(--tenue); text-decoration: none; }
+.migas { font-size: 14px; color: var(--tenue); margin-bottom: 14px; }
+.migas a { color: var(--tenue); text-decoration: none; display: inline-block; padding: 4px 0; }
 .migas a:hover { color: var(--texto); }
 .guia figure.ilus { margin: 8px 0 28px; }
 .guia-llamada { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--borde); border-left: 3px solid var(--acento); border-radius: 0 14px 14px 0; font-size: 16px; color: var(--texto-2); }

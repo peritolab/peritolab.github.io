@@ -426,6 +426,7 @@ a.pill:hover { color: var(--texto); border-color: #D3D2CC; }
 .guia-tarjeta p { font-size: 15px; }
 .guia-todas { margin-top: 24px; font-weight: 500; }
 .guia-todas a { text-decoration: none; }
+.guia-mas a, .guia-todas a { display: inline-block; padding: 4px 0; }
 
 /* ---------- Página de descarga ---------- */
 .descarga-ok { width: 52px; height: 52px; border-radius: 50%; background: var(--ok-claro); color: var(--ok); display: flex; align-items: center; justify-content: center; }
